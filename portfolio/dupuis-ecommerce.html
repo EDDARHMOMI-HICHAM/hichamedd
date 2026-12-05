@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MKFV7MVS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Étude de Cas UI/UX E-Commerce Luxe : DUPUIS | Hicham Edd</title>
+
+  <meta name="description" content="Refonte UI/UX et stratégie CRO pour DUPUIS, maison de soins capillaires : parcours d'achat premium, fiches produits et abonnement. Voir le projet.">
+  <meta name="author" content="Hicham Eddarhmoumi">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hichamedd.com/portfolio/dupuis-ecommerce.html">
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fr_MA">
+  <meta property="og:site_name" content="Hicham Edd">
+  <meta property="og:title" content="Étude de Cas UI/UX E-Commerce Luxe : DUPUIS | Hicham Edd">
+  <meta property="og:description" content="Refonte UI/UX et stratégie CRO pour DUPUIS : parcours d'achat premium, preuve clinique et conversion e-commerce.">
+  <meta property="og:url" content="https://hichamedd.com/portfolio/dupuis-ecommerce.html">
+  <meta property="og:image" content="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_01_Hero_Methode.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Étude de Cas UI/UX E-Commerce Luxe : DUPUIS | Hicham Edd">
+  <meta name="twitter:description" content="Architecture e-commerce de luxe et stratégie CRO pour la marque DUPUIS.">
+  <meta name="twitter:image" content="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_01_Hero_Methode.webp">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Étude de Cas DUPUIS : Architecture E-Commerce de Luxe & CRO",
+    "url": "https://hichamedd.com/portfolio/dupuis-ecommerce.html",
+    "inLanguage": "fr",
+    "creator": {
+      "@type": "Person",
+      "name": "Hicham Eddarhmoumi"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            cairo: ['Cairo', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              gold: '#F5B700',
+              goldHover: '#E0A700',
+              dark: '#0D0D0D',
+              surface: '#141414',
+              card: '#1A1A1A',
+              border: '#2A2A2A',
+              muted: '#9E9E9E',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="antialiased bg-[#0D0D0D] text-gray-100 min-h-screen flex flex-col selection:bg-brand-gold selection:text-black" style="font-family: 'Cairo', system-ui, -apple-system, sans-serif;">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-[#0D0D0D]/90 backdrop-blur-md border-b border-brand-border/60 transition-all duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center group focus:outline-none flex-shrink-0">
+        <img src="../assets/images/logo.png" alt="Hicham Edd" class="h-9 sm:h-10 w-auto object-contain group-hover:scale-105 transition-transform">
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1 lg:gap-2 bg-brand-surface/80 p-1.5 rounded-full border border-brand-border overflow-x-auto">
+        <a href="../index.html" data-page="home" class="nav-link-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium transition-all text-gray-300 hover:text-white hover:bg-brand-card/60" data-i18n="nav.home">Accueil</a>
+        <a href="../services.html" data-page="services" class="nav-link-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium transition-all text-gray-300 hover:text-white hover:bg-brand-card/60" data-i18n="nav.services">Services &amp; Packs</a>
+        <a href="../portfolio.html" data-page="portfolio" class="nav-link-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium transition-all text-brand-gold bg-brand-card" data-i18n="nav.portfolio">Portfolio</a>
+        <a href="../blog.html" data-page="blog" class="nav-link-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium transition-all text-gray-300 hover:text-white hover:bg-brand-card/60" data-i18n="nav.blog">Articles</a>
+        <a href="../about.html" data-page="about" class="nav-link-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium transition-all text-gray-300 hover:text-white hover:bg-brand-card/60" data-i18n="nav.about">À propos</a>
+        <a href="../contact.html" data-page="contact" class="nav-link-btn whitespace-nowrap px-4 py-1.5 rounded-full text-sm font-medium transition-all text-gray-300 hover:text-white hover:bg-brand-card/60" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3 flex-shrink-0">
+        <!-- Desktop Language Switcher -->
+        <button onclick="toggleLanguage()" class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-surface hover:bg-brand-card border border-brand-border text-xs font-bold text-gray-200 transition-all hover:border-brand-gold/50 shadow-sm whitespace-nowrap" title="Changer la langue / تبديل اللغة">
+          <span class="current-lang-flag text-base" id="current-lang-flag">🇲🇦</span>
+          <span class="current-lang-text text-xs" id="current-lang-text">الدارجة</span>
+          <span class="text-[10px] text-brand-gold">⇄</span>
+        </button>
+
+        <!-- Mobile Hamburger Button -->
+        <button onclick="toggleMobileMenu()" class="md:hidden flex items-center justify-center p-2.5 rounded-xl bg-brand-surface border border-brand-border text-gray-300 hover:text-white hover:border-brand-gold/50 focus:outline-none transition-colors" aria-label="Menu Mobile">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-surface/98 backdrop-blur-xl border-b border-brand-border px-4 py-4 space-y-4 shadow-2xl">
+      <nav class="space-y-1">
+        <a href="../index.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:bg-brand-card hover:text-brand-gold transition-colors" data-i18n="nav.home">Accueil</a>
+        <a href="../services.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:bg-brand-card hover:text-brand-gold transition-colors" data-i18n="nav.services">Services &amp; Packs</a>
+        <a href="../portfolio.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-brand-gold bg-brand-card transition-colors" data-i18n="nav.portfolio">Portfolio</a>
+        <a href="../blog.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:bg-brand-card hover:text-brand-gold transition-colors" data-i18n="nav.blog">Articles</a>
+        <a href="../about.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:bg-brand-card hover:text-brand-gold transition-colors" data-i18n="nav.about">À propos</a>
+        <a href="../contact.html" class="block px-4 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:bg-brand-card hover:text-brand-gold transition-colors" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="pt-3 border-t border-brand-border/70 flex flex-col gap-2.5">
+        <button onclick="toggleLanguage()" class="w-full flex items-center justify-between px-4 py-2.5 rounded-xl bg-brand-card hover:bg-brand-surface border border-brand-border text-xs font-bold text-gray-200 transition-all hover:border-brand-gold/50">
+          <span class="flex items-center gap-2">
+            <span class="current-lang-flag text-base">🇲🇦</span>
+            <span class="current-lang-text text-xs">الدارجة</span>
+          </span>
+          <span class="text-xs text-brand-gold font-mono">Changer la langue / تبديل ⇄</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TRANSLATION OVERLAY -->
+  <div id="lang-switch-overlay">
+    <div class="spinner-gold"></div>
+    <span id="lang-switch-text" class="text-sm md:text-base font-bold text-white tracking-wide">Traduction en cours...</span>
+  </div>
+
+  <main class="flex-grow" style="font-family: 'Cairo', system-ui, -apple-system, sans-serif;">
+    <div class="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+      <!-- =================================================================== -->
+      <!-- 1. HERO / CASE STUDY HEADER                                         -->
+      <!-- =================================================================== -->
+      <section class="space-y-10 reveal-item">
+        <div class="flex items-center justify-between flex-wrap gap-4">
+          <a href="../portfolio.html" data-i18n="case_dupuis.back_btn" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-surface hover:bg-brand-card border border-brand-border hover:border-brand-gold/50 text-xs font-bold text-gray-300 hover:text-brand-gold transition-all">
+            ← Retour au Portfolio
+          </a>
+          <span data-i18n="case_dupuis.badge" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-brand-gold/15 text-brand-gold border border-brand-gold/30">
+            Étude de Cas • UI/UX &amp; Stratégie CRO — DUPUIS (Canada)
+          </span>
+        </div>
+
+        <div class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-10 shadow-2xl space-y-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 space-y-6">
+              <div>
+                <span data-i18n="case_dupuis.hero_eyebrow" class="text-xs font-bold text-brand-gold block mb-2">E-Commerce Dermo-Cosmétique &amp; Soins Capillaires — Canada / Québec</span>
+                <h1 data-i18n="case_dupuis.hero_title" class="text-3xl sm:text-4xl lg:text-[42px] font-black text-white leading-tight">
+                  <span class="text-brand-gold">DUPUIS</span> — Architecture e-commerce de luxe conçue pour convertir et maximiser la valeur client
+                </h1>
+                <p data-i18n="case_dupuis.hero_desc" class="text-gray-300 text-sm sm:text-base mt-4 leading-relaxed">
+                  Design UI/UX &amp; Stratégie CRO pour une maison québécoise de soins capillaires haute performance : allier désirabilité éditoriale, preuve clinique chiffrée et mécanique d'abonnement récurrent.
+                </p>
+              </div>
+
+              <!-- 4 KPI / METADATA STATS -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-3.5 text-center">
+                  <span data-i18n="case_dupuis.kpi1_label" class="text-[11px] text-gray-400 block">Client</span>
+                  <span data-i18n="case_dupuis.kpi1_val" class="text-sm font-extrabold text-brand-gold mt-1 block">DUPUIS (QC)</span>
+                </div>
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-3.5 text-center">
+                  <span data-i18n="case_dupuis.kpi2_label" class="text-[11px] text-gray-400 block">Secteur</span>
+                  <span data-i18n="case_dupuis.kpi2_val" class="text-sm font-extrabold text-white mt-1 block">Beauté &amp; DTC</span>
+                </div>
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-3.5 text-center">
+                  <span data-i18n="case_dupuis.kpi3_label" class="text-[11px] text-gray-400 block">Rôle</span>
+                  <span data-i18n="case_dupuis.kpi3_val" class="text-sm font-extrabold text-white mt-1 block">UI/UX &amp; CRO</span>
+                </div>
+                <div class="bg-brand-surface border border-brand-border rounded-2xl p-3.5 text-center">
+                  <span data-i18n="case_dupuis.kpi4_label" class="text-[11px] text-gray-400 block">Système</span>
+                  <span data-i18n="case_dupuis.kpi4_val" class="text-sm font-extrabold text-emerald-400 mt-1 block">Bilingue FR/EN</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Lead Visual (Image 01) -->
+            <div class="lg:col-span-6">
+              <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_01_Hero_Methode.webp', 'DUPUIS — Hero Éditorial & Méthode en 4 Étapes')" class="group relative rounded-2xl overflow-hidden border border-brand-gold/40 bg-black shadow-2xl cursor-pointer">
+                <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_01_Hero_Methode.webp" alt="Interface e-commerce de luxe DUPUIS : section Hero éditoriale et méthode de soin capillaire en 4 étapes" class="w-full h-auto rounded-xl group-hover:scale-[1.02] transition-transform duration-500">
+                <span data-i18n="case_dupuis.hero_img_tag" class="absolute bottom-3 right-3 bg-black/80 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-brand-gold border border-brand-gold/30">
+                  DUPUIS E-Commerce • Agrandir 🔍
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Detailed Project Summary Metadata Grid -->
+          <div class="pt-6 border-t border-brand-border/70 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-brand-surface border border-brand-border rounded-2xl p-4 space-y-1">
+              <span data-i18n="case_dupuis.meta1_label" class="text-[11px] font-bold uppercase tracking-wider text-brand-gold block">Client</span>
+              <p data-i18n="case_dupuis.meta1_val" class="text-xs text-gray-200 leading-relaxed">
+                DUPUIS — Marque canadienne / québécoise de soins capillaires &amp; dermo-cosmétiques de luxe
+              </p>
+            </div>
+            <div class="bg-brand-surface border border-brand-border rounded-2xl p-4 space-y-1">
+              <span data-i18n="case_dupuis.meta2_label" class="text-[11px] font-bold uppercase tracking-wider text-brand-gold block">Secteur</span>
+              <p data-i18n="case_dupuis.meta2_val" class="text-xs text-gray-200 leading-relaxed">
+                Beauté, Soin Capillaire &amp; E-commerce DTC (Direct-to-Consumer)
+              </p>
+            </div>
+            <div class="bg-brand-surface border border-brand-border rounded-2xl p-4 space-y-1">
+              <span data-i18n="case_dupuis.meta3_label" class="text-[11px] font-bold uppercase tracking-wider text-brand-gold block">Rôle</span>
+              <p data-i18n="case_dupuis.meta3_val" class="text-xs text-gray-200 leading-relaxed">
+                Senior UI/UX Designer &amp; Stratège Conversion
+              </p>
+            </div>
+            <div class="bg-brand-surface border border-brand-border rounded-2xl p-4 space-y-1">
+              <span data-i18n="case_dupuis.meta4_label" class="text-[11px] font-bold uppercase tracking-wider text-brand-gold block">Livrables</span>
+              <p data-i18n="case_dupuis.meta4_val" class="text-xs text-gray-200 leading-relaxed">
+                Direction artistique digitale, Architecture Page Guide/Routine &amp; Fiches Produits (Sérum Renaissance, Shampooing Densifiant, Grow &amp; Glow, Trio Croissance), Design System bilingue (FR/EN)
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 2. LE DÉFI & OBJECTIF BUSINESS                                      -->
+      <!-- =================================================================== -->
+      <section class="bg-brand-surface border border-brand-border rounded-3xl p-6 sm:p-10 space-y-8 reveal-item">
+        <div class="max-w-3xl space-y-3">
+          <span data-i18n="case_dupuis.defi_eyebrow" class="text-xs font-bold tracking-wider text-brand-gold block">01 • Le Défi &amp; Objectif Business</span>
+          <h2 data-i18n="case_dupuis.defi_title" class="text-2xl sm:text-3xl font-extrabold text-white">
+            Concilier désirabilité éditoriale et performance commerciale
+          </h2>
+          <p data-i18n="case_dupuis.defi_desc" class="text-gray-300 text-sm sm:text-base leading-relaxed">
+            Sur le segment du soin capillaire premium nord-américain, les marques font face à une tension constante : un design trop médical brise l'émotion de marque, tandis qu'une mise en page purement éditoriale laisse les acheteurs indécis face au prix. Pour <strong class="text-white">DUPUIS</strong>, la mission consistait à concevoir une expérience e-commerce capable de :
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Objective 1 -->
+          <div class="bg-brand-card border border-brand-border rounded-2xl p-6 space-y-3 hover:border-brand-gold/50 transition-all">
+            <div class="w-11 h-11 rounded-xl bg-brand-gold text-black font-black text-base flex items-center justify-center shadow-lg shadow-brand-gold/20">
+              01
+            </div>
+            <h3 data-i18n="case_dupuis.obj1_title" class="text-base font-extrabold text-white">Positionnement Luxe Immédiat</h3>
+            <p data-i18n="case_dupuis.obj1_desc" class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+              Légitimer un positionnement tarifaire haut de gamme dès le premier regard grâce à une esthétique éditoriale monochrome et lumineuse.
+            </p>
+          </div>
+
+          <!-- Objective 2 -->
+          <div class="bg-brand-card border border-brand-border rounded-2xl p-6 space-y-3 hover:border-brand-gold/50 transition-all">
+            <div class="w-11 h-11 rounded-xl bg-brand-gold text-black font-black text-base flex items-center justify-center shadow-lg shadow-brand-gold/20">
+              02
+            </div>
+            <h3 data-i18n="case_dupuis.obj2_title" class="text-base font-extrabold text-white">Preuve Clinique Sans Friction</h3>
+            <p data-i18n="case_dupuis.obj2_desc" class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+              Supprimer le doute avant l'achat en rendant les résultats cliniques et la temporalité des effets immédiatement lisibles.
+            </p>
+          </div>
+
+          <!-- Objective 3 -->
+          <div class="bg-brand-card border border-brand-border rounded-2xl p-6 space-y-3 hover:border-brand-gold/50 transition-all">
+            <div class="w-11 h-11 rounded-xl bg-brand-gold text-black font-black text-base flex items-center justify-center shadow-lg shadow-brand-gold/20">
+              03
+            </div>
+            <h3 data-i18n="case_dupuis.obj3_title" class="text-base font-extrabold text-white">Maximisation AOV &amp; LTV</h3>
+            <p data-i18n="case_dupuis.obj3_desc" class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+              Augmenter le panier moyen (AOV) et la valeur vie client (LTV) via l'intégration fluide de routines complémentaires et d'une offre d'abonnement à <strong class="text-brand-gold">-15 %</strong>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 3. DÉCISIONS UX/UI STRATÉGIQUES (1-TO-1 IMAGE-TEXT PAIRING 01 → 07) -->
+      <!-- =================================================================== -->
+      <section class="space-y-12">
+        <div class="text-center max-w-2xl mx-auto reveal-item">
+          <span data-i18n="case_dupuis.ux_eyebrow" class="text-xs font-bold tracking-wider text-brand-gold">02 • Décisions UX/UI Stratégiques</span>
+          <h2 data-i18n="case_dupuis.ux_title" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+            Anatomie d'un tunnel produit orienté conversion
+          </h2>
+          <p data-i18n="case_dupuis.ux_desc" class="text-gray-400 text-sm mt-2">
+            Chaque écran a été pensé pour lever une objection précise, guider l'œil vers l'action et transformer un visiteur curieux en client récurrent. Cliquez sur n'importe quel visuel pour l'inspecter en plein écran.
+          </p>
+        </div>
+
+        <!-- IMAGE 01: 2-Column Split Card -->
+        <article class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl reveal-item">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-brand-gold text-black font-black text-sm flex items-center justify-center flex-shrink-0">01</span>
+                <span data-i18n="case_dupuis.s1_badge" class="px-3 py-1 rounded-full bg-brand-surface border border-brand-border text-[11px] font-bold text-brand-gold">
+                  Image 01 • Hero &amp; Protocole
+                </span>
+              </div>
+              <h3 data-i18n="case_dupuis.s1_title" class="text-xl sm:text-2xl font-extrabold text-white">
+                Hero Éditorial &amp; Méthode en 4 Étapes
+              </h3>
+              <p data-i18n="case_dupuis.s1_desc" class="text-sm sm:text-base text-gray-300 leading-relaxed">
+                L'ouverture privilégie une photographie éditoriale respirante associée à une barre de réassurance à fort contraste (<strong class="text-white">Approuvé par des dermatologues · Marque Québécoise · Sans cruauté</strong>). Juste en dessous, la frise visuelle « De l'intérieur jusqu'aux pointes » (<strong class="text-brand-gold">Nourrir, Préparer, Cibler, Protéger</strong>) transforme une gamme de produits isolés en un protocole d'experts, préparant psychologiquement le visiteur à l'achat multi-produits.
+              </p>
+            </div>
+            <div class="lg:col-span-6">
+              <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_01_Hero_Methode.webp', '01 • Hero Éditorial & Méthode en 4 Étapes')" class="group relative rounded-2xl overflow-hidden border border-brand-border hover:border-brand-gold/60 bg-black cursor-pointer transition-all">
+                <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_01_Hero_Methode.webp" alt="DUPUIS Image 01 : Hero éditorial et méthode capillaire en 4 étapes" loading="lazy" class="w-full h-auto rounded-xl group-hover:scale-[1.02] transition-transform duration-500">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- IMAGE 02: 2-Column Split Card Reversed -->
+        <article class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl reveal-item">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 lg:order-2 space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-brand-gold text-black font-black text-sm flex items-center justify-center flex-shrink-0">02</span>
+                <span data-i18n="case_dupuis.s2_badge" class="px-3 py-1 rounded-full bg-brand-surface border border-brand-border text-[11px] font-bold text-brand-gold">
+                  Image 02 • Page Produit
+                </span>
+              </div>
+              <h3 data-i18n="case_dupuis.s2_title" class="text-xl sm:text-2xl font-extrabold text-white">
+                Fiche Produit Above-the-Fold
+              </h3>
+              <p data-i18n="case_dupuis.s2_desc" class="text-sm sm:text-base text-gray-300 leading-relaxed">
+                Dès l'arrivée sur la fiche <strong class="text-white">Renaissance Serum</strong>, l'écran se divise selon un ratio équilibré : galerie produit immersive à gauche, bloc décisionnel structuré à droite. Les badges d'actifs (<strong class="text-brand-gold">Amino Acid Complex, Capixyl, Red Clover Extract</strong>), la note sociale (<strong class="text-white">5.0 · 156 reviews</strong>) et les accordéons (<em>Ideal For, Ingredients, Benefits, How To Use</em>) permettent aux profils analytiques d'obtenir leurs réponses sans jamais quitter le bouton d'achat.
+              </p>
+            </div>
+            <div class="lg:col-span-6 lg:order-1">
+              <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_02_Product_AboveTheFold.webp', '02 • Fiche Produit Above-the-Fold — Renaissance Serum')" class="group relative rounded-2xl overflow-hidden border border-brand-border hover:border-brand-gold/60 bg-black cursor-pointer transition-all">
+                <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_02_Product_AboveTheFold.webp" alt="DUPUIS Image 02 : Fiche produit Renaissance Serum Above-the-Fold" loading="lazy" class="w-full h-auto rounded-xl group-hover:scale-[1.02] transition-transform duration-500">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- IMAGE 03: Full-Width Showcase Card -->
+        <article class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl space-y-6 reveal-item">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-brand-gold text-black font-black text-sm flex items-center justify-center flex-shrink-0">03</span>
+              <div>
+                <span data-i18n="case_dupuis.s3_badge" class="text-xs font-bold text-brand-gold block">Image 03 • Monétisation &amp; Rétention</span>
+                <h3 data-i18n="case_dupuis.s3_title" class="text-xl sm:text-2xl font-extrabold text-white">Buy-Box Unique vs Abonnement (-15 %)</h3>
+              </div>
+            </div>
+            <span data-i18n="case_dupuis.s3_tag" class="self-start md:self-center px-3.5 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-bold text-emerald-400">
+              Revenus Récurrents (LTV)
+            </span>
+          </div>
+
+          <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_03_BuyBox_Abonnement.webp', '03 • Buy-Box Unique vs Abonnement (-15 %)')" class="group relative rounded-2xl overflow-hidden border border-brand-border hover:border-brand-gold/60 bg-black cursor-pointer transition-all">
+            <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_03_BuyBox_Abonnement.webp" alt="DUPUIS Image 03 : Buy-Box achat unique versus abonnement -15 %" loading="lazy" class="w-full h-auto rounded-xl group-hover:scale-[1.01] transition-transform duration-500">
+          </div>
+
+          <p data-i18n="case_dupuis.s3_desc" class="text-sm sm:text-base text-gray-300 leading-relaxed max-w-4xl">
+            La Buy-Box articule avec clarté l'achat unique (soutenu par la facilité de paiement en 4 fois sans frais <strong class="text-white">Afterpay</strong>) et l'écosystème d'abonnement DUPUIS (<strong class="text-brand-gold">-15 %</strong>). En associant l'économie immédiate au concept <strong class="text-white">« Constance = Résultats »</strong>, l'interface aligne l'intérêt biologique du client (régularité du traitement) avec l'objectif financier de la marque (revenus récurrents prévisibles).
+          </p>
+        </article>
+
+        <!-- IMAGE 04: 2-Column Split Card -->
+        <article class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl reveal-item">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-brand-gold text-black font-black text-sm flex items-center justify-center flex-shrink-0">04</span>
+                <span data-i18n="case_dupuis.s4_badge" class="px-3 py-1 rounded-full bg-brand-surface border border-brand-border text-[11px] font-bold text-brand-gold">
+                  Image 04 • Crédibilité Scientifique
+                </span>
+              </div>
+              <h3 data-i18n="case_dupuis.s4_title" class="text-xl sm:text-2xl font-extrabold text-white">
+                Preuve Sociale Clinique (91 % / 84 %) &amp; Avant/Après
+              </h3>
+              <p data-i18n="case_dupuis.s4_desc" class="text-sm sm:text-base text-gray-300 leading-relaxed">
+                Dans la galerie produit même, un bloc noir typographique brise le rythme blanc pour imposer trois preuves chiffrées issues d'essais cliniques : <strong class="text-brand-gold">91 %</strong> de réduction de la chute, <strong class="text-brand-gold">84 %</strong> de signes visibles de repousse et <strong class="text-brand-gold">84 %</strong> de chevelure plus dense. Couplés aux visuels comparatifs <strong class="text-white">Avant / Après 3 et 4 mois</strong>, ces indicateurs répondent à l'objection principale avant même le premier scroll.
+              </p>
+            </div>
+            <div class="lg:col-span-6 flex justify-center">
+              <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_04_Preuve_Clinique_91_84.webp', '04 • Preuve Sociale Clinique (91 % / 84 %) & Avant/Après')" class="group relative w-full max-w-md rounded-2xl overflow-hidden border border-brand-border hover:border-brand-gold/60 bg-black cursor-pointer transition-all">
+                <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_04_Preuve_Clinique_91_84.webp" alt="DUPUIS Image 04 : Preuve sociale clinique chiffrée 91 % et 84 %" loading="lazy" class="w-full h-auto rounded-xl group-hover:scale-[1.02] transition-transform duration-500">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- IMAGE 05: Full-Width Showcase Card -->
+        <article class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl space-y-6 reveal-item">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-brand-gold text-black font-black text-sm flex items-center justify-center flex-shrink-0">05</span>
+              <div>
+                <span data-i18n="case_dupuis.s5_badge" class="text-xs font-bold text-brand-gold block">Image 05 • Cross-Sell &amp; Panier Moyen</span>
+                <h3 data-i18n="case_dupuis.s5_title" class="text-xl sm:text-2xl font-extrabold text-white">Module « Complète ta routine Dupuis »</h3>
+              </div>
+            </div>
+            <span data-i18n="case_dupuis.s5_tag" class="self-start md:self-center px-3.5 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-bold text-brand-gold">
+              Augmentation AOV
+            </span>
+          </div>
+
+          <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_05_Complete_Your_Routine.webp', '05 • Module « Complète ta routine Dupuis »')" class="group relative rounded-2xl overflow-hidden border border-brand-border hover:border-brand-gold/60 bg-black cursor-pointer transition-all">
+            <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_05_Complete_Your_Routine.webp" alt="DUPUIS Image 05 : Module cross-sell Complète ta routine Dupuis" loading="lazy" class="w-full h-auto rounded-xl group-hover:scale-[1.01] transition-transform duration-500">
+          </div>
+
+          <p data-i18n="case_dupuis.s5_desc" class="text-sm sm:text-base text-gray-300 leading-relaxed max-w-4xl">
+            Plutôt que de reléguer le cross-sell à de simples suggestions génériques, la section <strong class="text-white">Complète ta routine</strong> numérote chaque soin (<strong class="text-brand-gold">Étape 1, Étape 2, Étape 3</strong>) avec prix, note client et bouton <strong class="text-white">Ajouter en un clic</strong>. Présenter l'upsell comme la continuité logique du rituel augmente naturellement le nombre d'articles par commande sans agressivité commerciale.
+          </p>
+        </article>
+
+        <!-- IMAGE 06: Full-Width Showcase Card -->
+        <article class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl space-y-6 reveal-item">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-brand-gold text-black font-black text-sm flex items-center justify-center flex-shrink-0">06</span>
+              <div>
+                <span data-i18n="case_dupuis.s6_badge" class="text-xs font-bold text-brand-gold block">Image 06 • Gestion des Attentes &amp; Rétention</span>
+                <h3 data-i18n="case_dupuis.s6_title" class="text-xl sm:text-2xl font-extrabold text-white">Timeline des Résultats (Dès 30 jours → 6 mois+)</h3>
+              </div>
+            </div>
+            <span data-i18n="case_dupuis.s6_tag" class="self-start md:self-center px-3.5 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-bold text-emerald-400">
+              Réduction du Churn
+            </span>
+          </div>
+
+          <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_06_Timeline_Resultats.webp', '06 • Timeline des Résultats (30 jours → 6 mois+)')" class="group relative rounded-2xl overflow-hidden border border-brand-border hover:border-brand-gold/60 bg-black cursor-pointer transition-all">
+            <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_06_Timeline_Resultats.webp" alt="DUPUIS Image 06 : Timeline des résultats capillaires de 30 jours à 6 mois+" loading="lazy" class="w-full h-auto rounded-xl group-hover:scale-[1.01] transition-transform duration-500">
+          </div>
+
+          <p data-i18n="case_dupuis.s6_desc" class="text-sm sm:text-base text-gray-300 leading-relaxed max-w-4xl">
+            La section sombre <strong class="text-white">« How Long To See Results? »</strong> projette l'acheteur sur une courbe réaliste en 4 jalons (<strong class="text-brand-gold">30 jours, 3 mois, 4 à 5 mois, 6 mois et plus</strong>). En fixant des attentes claires dès la fiche produit, DUPUIS réduit les abandons prématurés, consolide la satisfaction post-achat et renforce la rétention sur les renouvellements d'abonnement.
+          </p>
+        </article>
+
+        <!-- IMAGE 07: 2-Column Split Card -->
+        <article class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl reveal-item">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-5">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-brand-gold text-black font-black text-sm flex items-center justify-center flex-shrink-0">07</span>
+                <span data-i18n="case_dupuis.s7_badge" class="px-3 py-1 rounded-full bg-brand-surface border border-brand-border text-[11px] font-bold text-brand-gold">
+                  Image 07 • Vision Système
+                </span>
+              </div>
+              <h3 data-i18n="case_dupuis.s7_title" class="text-xl sm:text-2xl font-extrabold text-white">
+                Architecture Globale des Pages
+              </h3>
+              <p data-i18n="case_dupuis.s7_desc" class="text-sm sm:text-base text-gray-300 leading-relaxed">
+                La vue d'ensemble révèle l'équilibre rythmique entre respiration éditoriale et densité informative. L'alternance maîtrisée de fonds clairs, d'accents noirs haute lisibilité et de schémas scientifiques (<strong class="text-white">Ingrédients Clés</strong>) maintient l'attention jusqu'au pied de page tout en conservant une cohérence irréprochable sur l'ensemble du catalogue :
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="px-3 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-bold text-gray-200">Trio Croissance</span>
+                <span class="px-3 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-bold text-gray-200">Grow &amp; Glow</span>
+                <span class="px-3 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-bold text-gray-200">Shampooing Densifiant</span>
+                <span class="px-3 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs font-bold text-brand-gold">Sérum Renaissance</span>
+              </div>
+              <p data-i18n="case_dupuis.s7_tip" class="text-xs text-gray-400">
+                Astuce : Cliquez sur l'aperçu vertical ci-contre pour explorer l'architecture complète en plein écran.
+              </p>
+            </div>
+            <div class="lg:col-span-5 flex justify-center">
+              <div onclick="openDupuisLightbox('https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_07_Architecture_Pages.webp', '07 • Architecture Globale des Pages DUPUIS')" class="group relative w-full max-w-xs sm:max-w-sm rounded-2xl overflow-hidden border border-brand-border hover:border-brand-gold/60 bg-black cursor-pointer transition-all shadow-2xl">
+                <img src="https://res.cloudinary.com/qjxzhv6g/image/upload/f_auto/q_auto/DUPUIS_Image_07_Architecture_Pages.webp" alt="DUPUIS Image 07 : Architecture globale des pages et design system e-commerce" loading="lazy" class="w-full h-auto rounded-xl group-hover:scale-[1.01] transition-transform duration-500">
+                <span data-i18n="case_dupuis.s7_img_tag" class="absolute bottom-3 right-3 bg-black/85 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-brand-gold border border-brand-gold/30">
+                  Vue complète 🔍
+                </span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 4. FINAL EXECUTIVE CTA SECTION                                      -->
+      <!-- =================================================================== -->
+      <section class="bg-gradient-to-br from-brand-card via-[#17140A] to-brand-card border border-brand-gold/40 rounded-3xl p-8 sm:p-10 text-center space-y-5 reveal-item">
+        <span data-i18n="case_dupuis.cta_badge" class="inline-block px-3 py-1 rounded-full bg-brand-gold/15 border border-brand-gold/30 text-brand-gold text-xs font-bold">
+          UI/UX E-Commerce &amp; Stratégie CRO
+        </span>
+        <h2 data-i18n="case_dupuis.cta_title" class="text-2xl sm:text-3xl font-black text-white max-w-3xl mx-auto leading-tight">
+          Vous développez une marque e-commerce premium ou préparez une refonte orientée conversion ?
+        </h2>
+        <p data-i18n="case_dupuis.cta_desc" class="text-gray-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+          Concevons une interface qui élève votre image de marque, rassure vos clients dès la première seconde et augmente durablement votre panier moyen.
+        </p>
+
+        <div data-i18n="case_dupuis.cta_box" class="max-w-xl mx-auto bg-brand-surface/80 border border-brand-border rounded-2xl p-4 text-xs sm:text-sm text-gray-300">
+          <strong class="text-brand-gold">Demander un devis sur-mesure :</strong> Audit rapide de votre tunnel produit et proposition d'architecture UI/UX sous 24 h.
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+          <a href="https://wa.me/212653342503?text=Bonjour%20Hicham,%20j'ai%20vu%20l'%C3%A9tude%20de%20cas%20DUPUIS%20et%20je%20souhaite%20demander%20un%20devis%20sur-mesure%20pour%20mon%20site%20e-commerce." target="_blank" rel="noopener noreferrer" data-i18n="case_dupuis.cta_whatsapp" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-black font-extrabold text-sm transition-all shadow-lg shadow-brand-gold/20 flex items-center justify-center gap-2">
+            Échanger directement sur WhatsApp (+212 6 53 34 25 03) 📲
+          </a>
+          <a href="../contact.html" data-i18n="case_dupuis.cta_quote" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-brand-surface hover:bg-brand-card border border-brand-border hover:border-brand-gold/50 text-white font-bold text-sm transition-all">
+            Demander un devis sur-mesure
+          </a>
+          <a href="../portfolio.html" data-i18n="case_dupuis.cta_back" class="w-full sm:w-auto px-5 py-3.5 rounded-xl bg-transparent hover:bg-brand-surface border border-brand-border text-gray-300 font-bold text-sm transition-all">
+            Retour au Portfolio
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- LIGHTWEIGHT FULLSCREEN IMAGE LIGHTBOX -->
+  <div id="dupuis-lightbox" class="hidden fixed inset-0 z-[60] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4" onclick="closeDupuisLightbox()">
+    <button onclick="closeDupuisLightbox()" class="absolute top-5 left-5 w-11 h-11 rounded-full bg-brand-surface hover:bg-brand-gold hover:text-black border border-brand-border text-white flex items-center justify-center text-lg font-bold transition-all z-30 shadow-2xl" aria-label="Fermer / إغلاق">
+      ✕
+    </button>
+    <div class="max-w-5xl w-full max-h-[90vh] overflow-y-auto flex flex-col items-center gap-3 p-2" onclick="event.stopPropagation()">
+      <img id="dupuis-lightbox-img" src="" alt="DUPUIS Case Study Fullscreen" class="w-auto max-w-full h-auto rounded-2xl border border-brand-border shadow-2xl">
+      <span id="dupuis-lightbox-caption" class="text-xs text-gray-300 font-bold"></span>
+    </div>
+  </div>
+
+  <!-- FOOTER (EXACTLY 4 LINKS + UPDATED SOCIAL BAR) -->
+  <footer class="bg-black border-t border-brand-border py-8 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+        <div class="flex flex-wrap items-center justify-center gap-6">
+          <a href="../privacy.html" class="hover:text-brand-gold transition-colors" data-i18n="legal.privacy_title">Politique de Confidentialité &amp; Données</a>
+          <a href="../terms.html" class="hover:text-brand-gold transition-colors" data-i18n="legal.terms_title">Conditions d'Utilisation &amp; Service Légal</a>
+          <a href="../about.html" class="hover:text-brand-gold transition-colors" data-i18n="nav.about">À propos</a>
+          <a href="../contact.html" class="hover:text-brand-gold transition-colors" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div class="text-center md:text-right rtl:md:text-left text-[11px] text-gray-400">
+          <span data-i18n="legal.footer_rights">© 2026 Hicham Edd. Tous droits réservés. Devis &amp; Facture Légale Maroc.</span>
+        </div>
+      </div>
+
+      <!-- Social Media Icon Buttons -->
+      <div class="pt-4 border-t border-brand-border/40 flex items-center justify-center flex-wrap gap-3">
+        <a href="https://www.facebook.com/profile.php?id=61592426761611" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110" aria-label="Facebook" title="Facebook">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://youtube.com/@hixamed" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110" aria-label="YouTube" title="YouTube">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/hixam.ed" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110" aria-label="Instagram" title="Instagram">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.behance.net/hichamedd" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110" aria-label="Behance" title="Behance">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-4.726 3-3.159 0-5.5-2.28-5.5-5.5 0-3.327 2.451-5.5 5.5-5.5 3.325 0 5.251 2.373 5.097 5.75h-8.081c.078 1.498 1.055 2.5 2.484 2.5 1.341 0 2.115-.658 2.441-1.25h2.785zm-7.611-4.25h5.362c-.114-1.332-1.018-2.05-2.262-2.05-1.396 0-2.316.899-2.5 2.05zm-9.115 7.25h-7v-15h7.106c3.084 0 5.144 1.55 5.144 4.223 0 1.635-.916 2.977-2.316 3.65 1.83.693 2.766 2.302 2.766 4.195 0 3.087-2.348 4.932-5.7 4.932zm-4-9h3.454c1.474 0 2.546-.667 2.546-1.928 0-1.196-.995-1.822-2.455-1.822h-3.545v3.75zm0 6.25h3.636c1.688 0 2.864-.789 2.864-2.188 0-1.365-1.127-2.062-2.818-2.062h-3.682v4.25z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/hichameddarhmoumi/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110" aria-label="LinkedIn" title="LinkedIn">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a href="https://contra.com/hicham_eddarhmoumi_eonzboqv/work?r=hicham_eddarhmoumi_eonzboqv" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110 text-xs font-black" aria-label="Contra" title="Contra">
+          C
+        </a>
+        <a href="https://wa.me/212653342503" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110" aria-label="WhatsApp" title="WhatsApp">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.57 4.184 1.564 5.939l-1.564 5.889 6.033-1.582c1.707.935 3.666 1.468 5.751 1.468 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="mailto:heddarhmoumi@gmail.com" class="w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110" aria-label="Email" title="Email">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/212653342503" target="_blank" rel="noopener noreferrer" class="whatsapp-float pulse-gold whatsapp-general-link" title="Discuter sur WhatsApp">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.159.57 4.184 1.564 5.939l-1.564 5.889 6.033-1.582c1.707.935 3.666 1.468 5.751 1.468 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/></svg>
+    <span class="hidden sm:inline">WhatsApp 06 53 34 25 03</span>
+  </a>
+
+  <script src="../assets/js/translations.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    window.openDupuisLightbox = function (src, caption) {
+      const lb = document.getElementById("dupuis-lightbox");
+      const img = document.getElementById("dupuis-lightbox-img");
+      const cap = document.getElementById("dupuis-lightbox-caption");
+      if (img) img.src = src;
+      if (cap) cap.textContent = caption || "";
+      if (lb) lb.classList.remove("hidden");
+    };
+
+    window.closeDupuisLightbox = function () {
+      const lb = document.getElementById("dupuis-lightbox");
+      if (lb) lb.classList.add("hidden");
+    };
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeDupuisLightbox();
+    });
+  </script>
+</body>
+</html>

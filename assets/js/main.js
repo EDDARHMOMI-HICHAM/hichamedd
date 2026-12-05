@@ -8,7 +8,7 @@
   'use strict';
 
   const WHATSAPP_PHONE = "212653342503";
-  let currentLang = 'darija'; // Default French
+  let currentLang = 'fr'; // Default French
 
 
 
@@ -56,6 +56,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     initLanguage();
     highlightActivePageNav();
+    fixFooterSocialIcons();
     initScrollObserver();
     initCalculator();
     initFAQ();
@@ -74,7 +75,7 @@
     if (saved === 'darija' || saved === 'fr') {
       currentLang = saved;
     } else {
-      currentLang = 'darija'; // Default Moroccan Darija
+      currentLang = 'fr'; // Default French
     }
     applyLanguage(currentLang);
   }
@@ -112,7 +113,7 @@
     }, 1000);
   }
 
-  function applyLanguage(lang) {
+function applyLanguage(lang) {
     if (!window.translations || !window.translations[lang]) return;
     const dict = window.translations[lang];
 
@@ -120,16 +121,17 @@
     document.documentElement.dir = dict.dir;
     document.title = dict.siteTitle;
 
-    document.querySelectorAll('.current-lang-text').forEach(el => {
-      el.innerText = lang === 'fr' ? "الدارجة" : "Français";
+    // Bouton de langue : drapeaux France & Maroc uniquement
+    document.querySelectorAll('button[onclick="toggleLanguage()"]').forEach(btn => {
+      const frActive = lang === 'fr';
+      btn.innerHTML = `
+        <span class="flex items-center gap-1.5">
+          <span class="text-base transition-all ${frActive ? 'opacity-100 scale-110' : 'opacity-40 hover:opacity-80'}" title="Français">🇫🇷</span>
+          <span class="text-[11px] text-brand-gold font-bold">⇄</span>
+          <span class="text-base transition-all ${!frActive ? 'opacity-100 scale-110' : 'opacity-40 hover:opacity-80'}" title="الدارجة المغربية">🇲🇦</span>
+        </span>
+      `;
     });
-    document.querySelectorAll('.current-lang-flag').forEach(el => {
-      el.innerText = lang === 'fr' ? "🇲🇦" : "🇫🇷";
-    });
-    const langBtnText = document.getElementById('current-lang-text');
-    const langBtnFlag = document.getElementById('current-lang-flag');
-    if (langBtnText) langBtnText.innerText = lang === 'fr' ? "الدارجة" : "Français";
-    if (langBtnFlag) langBtnFlag.innerText = lang === 'fr' ? "🇲🇦" : "🇫🇷";
 
     // Translate all elements with data-i18n
     const elements = document.querySelectorAll('[data-i18n]');
@@ -145,12 +147,12 @@
       }
     });
 
-    // Re-render Calculator if present on page
     // Call dedicated blog translations if present
     if (typeof window.applyBlogArticleTranslations === 'function') {
       window.applyBlogArticleTranslations(lang);
     }
 
+    // Re-render Calculator if present on page
     if (typeof calculateRate === 'function' && document.getElementById('calc-discounted-price')) {
       calculateRate();
     }
@@ -178,13 +180,14 @@ function highlightActivePageNav() {
     const path = window.location.pathname.toLowerCase();
     let pageName = 'home';
 
-    if (path.includes('services.html')) pageName = 'services';
-    else if (path.includes('blog.html') || path.includes('/blog/')) pageName = 'blog';
-    else if (path.includes('about.html')) pageName = 'about';
-    else if (path.includes('contact.html')) pageName = 'contact';
-    else if (path.includes('challenge.html')) pageName = 'challenge';
-    else if (path.includes('audit.html')) pageName = 'audit';
-    else if (path.includes('privacy.html') || path.includes('terms.html')) pageName = '';
+    if (path.includes('services')) pageName = 'services';
+    else if (path.includes('portfolio.html') || path.includes('/portfolio/') || path.endsWith('/portfolio')) pageName = 'portfolio';
+    else if (path.includes('blog.html') || path.includes('/blog/') || path.endsWith('/blog')) pageName = 'blog';
+    else if (path.includes('about')) pageName = 'about';
+    else if (path.includes('contact')) pageName = 'contact';
+    else if (path.includes('challenge')) pageName = 'challenge';
+    else if (path.includes('audit')) pageName = 'audit';
+    else if (path.includes('privacy') || path.includes('terms')) pageName = '';
     else if (path !== '/' && !path.endsWith('/index.html') && !path.endsWith('/')) {
       pageName = 'portfolio';
     }
@@ -192,11 +195,26 @@ function highlightActivePageNav() {
     document.querySelectorAll('.nav-link-btn').forEach(btn => {
       const target = btn.getAttribute('data-page');
       if (target === pageName) {
-        btn.classList.add('text-brand-gold', 'bg-brand-card');
+        btn.classList.add('text-brand-gold', 'bg-brand-card', 'font-bold');
         btn.classList.remove('text-gray-300');
       } else {
-        btn.classList.remove('text-brand-gold', 'bg-brand-card');
+        btn.classList.remove('text-brand-gold', 'bg-brand-card', 'font-bold');
         btn.classList.add('text-gray-300');
+      }
+    });
+
+    // تلوين الرابط النشط حتى فـ قائمة التليفون
+    document.querySelectorAll('#mobile-menu nav a').forEach(link => {
+      const href = (link.getAttribute('href') || '').toLowerCase();
+      const isMatch =
+        (pageName === 'home' && href.includes('index.html')) ||
+        (pageName && pageName !== 'home' && href.includes(pageName));
+      if (isMatch) {
+        link.classList.add('text-brand-gold', 'bg-brand-card', 'font-bold');
+        link.classList.remove('text-gray-300');
+      } else {
+        link.classList.remove('text-brand-gold', 'bg-brand-card', 'font-bold');
+        link.classList.add('text-gray-300');
       }
     });
 
@@ -630,6 +648,7 @@ function formatNumber(num) {
           // Re-initialize all interactive modules for the new content
           initLanguage();
           highlightActivePageNav();
+          fixFooterSocialIcons();
           initScrollObserver();
           initCalculator();
           initFAQ();
@@ -1122,6 +1141,44 @@ const postGalleryImages = [
         dotsContainer.appendChild(dot);
       });
     }
+  }
+
+
+  // =========================================================================
+  // UNIFIED FOOTER SOCIAL ICONS ACROSS ALL 35 PAGES
+  // =========================================================================
+  function fixFooterSocialIcons() {
+    const waLink = document.querySelector('footer a[aria-label="WhatsApp"]');
+    const container = waLink ? waLink.parentElement : null;
+    if (!container) return;
+
+    const btnClass = "w-9 h-9 rounded-xl bg-brand-surface hover:bg-brand-gold hover:text-black text-gray-400 border border-brand-border hover:border-brand-gold flex items-center justify-center transition-all duration-300 hover:scale-110";
+
+    container.innerHTML = `
+      <a href="https://www.facebook.com/profile.php?id=61592426761611" target="_blank" rel="noopener noreferrer" class="${btnClass}" aria-label="Facebook" title="Facebook">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://youtube.com/@hixamed" target="_blank" rel="noopener noreferrer" class="${btnClass}" aria-label="YouTube" title="YouTube">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/hixam.ed" target="_blank" rel="noopener noreferrer" class="${btnClass}" aria-label="Instagram" title="Instagram">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <a href="https://www.behance.net/hichamedd" target="_blank" rel="noopener noreferrer" class="${btnClass}" aria-label="Behance" title="Behance">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6.938 4.503c.702 0 1.34.06 1.92.188.577.13 1.07.33 1.485.61.41.28.733.65.96 1.12.225.47.34 1.05.34 1.73 0 .74-.17 1.36-.507 1.86-.338.5-.837.9-1.502 1.22.906.26 1.576.72 2.022 1.37.448.66.665 1.45.665 2.36 0 .75-.13 1.39-.41 1.93-.28.55-.67 1-1.16 1.35-.48.348-1.05.6-1.67.767-.61.165-1.252.25-1.91.25H0V4.503h6.938zM6.5 10.625c.635 0 1.156-.15 1.563-.45.406-.3.61-.79.61-1.47 0-.38-.07-.69-.208-.93-.14-.24-.324-.42-.556-.56-.23-.13-.496-.22-.795-.27-.3-.05-.606-.07-.92-.07H3.312v3.75H6.5zm.156 6.25c.35 0 .68-.03.99-.1.31-.07.58-.18.81-.33.23-.15.41-.36.55-.62.14-.26.208-.59.208-.99 0-.77-.216-1.32-.648-1.65-.433-.33-1.007-.5-1.72-.5H3.313v4.19h3.343zM15.406 6.875h5.625V5.312h-5.625v1.563zm2.906 1.813c.833 0 1.56.15 2.18.45.62.3 1.135.71 1.545 1.22.41.51.718 1.1.922 1.77.204.67.306 1.39.306 2.15v.66h-7.28c.04.88.287 1.56.742 2.04.455.48 1.078.72 1.87.72.58 0 1.08-.14 1.5-.42.42-.28.69-.64.81-1.08h2.312c-.34 1.04-.91 1.82-1.71 2.33-.8.51-1.77.77-2.91.77-.885 0-1.67-.14-2.356-.42-.686-.28-1.26-.67-1.723-1.17-.46-.5-.813-1.09-1.055-1.78-.242-.69-.363-1.45-.363-2.28 0-.81.125-1.56.375-2.25.25-.69.605-1.29 1.066-1.79.46-.5 1.022-.89 1.684-1.17.66-.28 1.404-.42 2.226-.42zm1.89 4.53c-.09-.74-.344-1.33-.762-1.77-.418-.44-.978-.66-1.68-.66-.42 0-.79.07-1.11.21-.32.14-.59.33-.81.57-.22.24-.39.52-.51.84-.12.32-.19.66-.21 1.01h5.082z"/></svg>      </a>
+      <a href="https://www.linkedin.com/in/hichameddarhmoumi/" target="_blank" rel="noopener noreferrer" class="${btnClass}" aria-label="LinkedIn" title="LinkedIn">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+      </a>
+      <a href="https://contra.com/hicham_eddarhmoumi_eonzboqv/work?r=hicham_eddarhmoumi_eonzboqv" target="_blank" rel="noopener noreferrer" class="${btnClass}" aria-label="Contra" title="Contra">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
+      </a>
+      <a href="https://wa.me/212653342503" target="_blank" rel="noopener noreferrer" class="${btnClass}" aria-label="WhatsApp" title="WhatsApp">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12.031 2C6.504 2 2.023 6.481 2.023 12.008c0 1.764.462 3.485 1.338 5.002L2 22l5.114-1.341a9.978 9.978 0 0 0 4.917 1.29h.004c5.526 0 10.008-4.481 10.008-10.008C22.043 6.481 17.558 2 12.031 2zm5.825 14.234c-.246.692-1.434 1.324-1.992 1.406-.514.076-1.164.108-1.878-.118-.433-.138-.988-.321-1.698-.628-2.989-1.291-4.941-4.301-5.091-4.5-.15-.199-1.217-1.618-1.217-3.087 0-1.469.77-2.19 1.043-2.488.273-.298.595-.373.794-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.597.844 2.063.918 2.212.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.31-.131.608.174.298.773 1.275 1.66 2.066 1.14 1.016 2.101 1.331 2.399 1.48.298.149.472.124.646-.075.174-.199.745-.87.944-1.168.199-.298.398-.248.671-.149.273.099 1.737.82 2.035.969.298.149.497.224.571.348.075.124.075.721-.171 1.413z"/></svg>
+      </a>
+      <a href="mailto:heddarhmoumi@gmail.com" class="${btnClass}" aria-label="Email" title="Email">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      </a>
+    `;
   }
 
 })();
