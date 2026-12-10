@@ -375,3 +375,77 @@ html[dir="rtl"] .whatsapp-float {
   box-shadow: 0 12px 30px rgba(245, 183, 0, 0.45);
   background: linear-gradient(135deg, #FFE082 0%, #F5B700 100%);
 }
+
+/* ==========================================================================
+   UNIFIED CONTAINER WIDTH & RESPONSIVE FRAMING (HEADER, MAIN, FOOTER)
+   ========================================================================== */
+body {
+  background-color: #080808 !important;
+  padding-inline: 0.75rem;
+}
+
+body > header,
+body > main,
+body > footer {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+body > header {
+  background-color: #0D0D0D !important;
+  border-left: 1px solid rgba(42, 42, 42, 0.55);
+  border-right: 1px solid rgba(42, 42, 42, 0.55);
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+}
+
+body > main {
+  background-color: transparent !important;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+/* Keep section borders/backgrounds inside the 1200px site frame with uniform spacing */
+body > main > section {
+  border-radius: 1rem;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+body > main > section.border-y,
+body > main > section.border-t,
+body > main > section.border-b {
+  border-left: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+}
+
+body > footer {
+  margin-top: 0 !important;
+  margin-bottom: 1.5rem !important;
+}
+
+/* Prevent horizontal overflow & fix clipped gradient descenders */
+h1 [data-i18n="hero.title_part2"],
+.bg-clip-text {
+  padding-bottom: 0.14em !important;
+  line-height: 1.3 !important;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding-inline: 0.5rem;
+  }
+  .whatsapp-float {
+    bottom: 14px !important;
+    right: 14px !important;
+    padding: 10px 12px !important;
+  }
+  html[dir="rtl"] .whatsapp-float {
+    right: auto !important;
+    left: 14px !important;
+  }
+}

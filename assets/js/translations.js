@@ -1,24 +1,24 @@
 /**
- * HICHAM EDD — COMPLETE BILINGUAL TRANSLATION SYSTEM
- * Languages: Français ('fr' - Default) & Moroccan Darija ('darija')
- * 100% Comprehensive Coverage (FAQ, Legal, Calculator, Modals, Badges)
+- HICHAM EDD — COMPLETE BILINGUAL TRANSLATION SYSTEM
+- Languages: Français ('fr' - Default) & Moroccan Darija ('darija')
+- 100% Comprehensive Coverage (FAQ, Legal, Calculator, Modals, Badges)
  */
 
 const translations = {
   // =========================================================================
   // FRANÇAIS (DEFAULT)
   // =========================================================================
-  fr: {
+fr: {
     dir: "ltr",
     langName: "Français",
     code: "fr",
     flag: "🇫🇷",
     siteTitle: "Hicham Eddarhmoumi | Graphic Designer & Monteur Vidéo Maroc",
     translatingText: "Traduction en français en cours...",
-    
+
     // Top Announcement Bar
-    announcement: "🔥 Offre Spéciale : -30% de réduction valable 30 jours à partir du 15 Novembre 2026 ! Devis & Facture Légale",
-    
+    announcement: "⚡ Disponible cette semaine pour nouveaux projets • Devis préalable & Facture légale Maroc",
+
     // Navigation (Must be whitespace-nowrap on single line)
     nav: {
       home: "Accueil",
@@ -29,12 +29,12 @@ const translations = {
       contact: "Contact",
       challenge: "🏆 Défi Créatif"
     },
-    
+
     // CTAs
     cta: {
       whatsapp: "WhatsApp Direct",
-    download_cert: "📥 Télécharger le certificat (Image)",
-      view_packs: "Voir les Tarifs",
+      download_cert: "📥 Télécharger le certificat (Image)",
+      view_packs: "Voir les Services",
       free_quote: "Demander un Devis",
       discuss_project: "Parler de votre projet",
       book_sprint: "Réserver ce sprint",
@@ -47,19 +47,19 @@ const translations = {
       view_brandbook: "Consulter la charte (10 slides)",
       send_message: "Envoyer le message & Réserver"
     },
-    
+
     // Hero Section
     hero: {
       online_status: "En ligne • Disponible cette semaine pour nouveaux projets",
       badge: "⚡ Designer & Monteur Vidéo IA à la journée pour Startups & Agences",
-      title_part1: "Travaillez avec un Designer Dédié par Jour",
-      title_part2: "(Per Day) Sans Engagements Long Terme",
-      subtitle: "Lancement de produit, campagnes publicitaires, génération et montage de vidéos par Intelligence Artificielle (IA) et montage professionnel par journée d'immersion : réactivité immédiate, Devis préalable et Facture légale conforme au Maroc.",
+      title_part1: "Travaillez avec un designer dédié",
+      title_part2: "à la journée, sans engagement long terme",
+      subtitle: "Lancement de produit, campagnes publicitaires, génération de vidéos par Intelligence Artificielle (IA) et montage professionnel par journée d'immersion : réactivité immédiate, devis préalable et facture légale conforme au Maroc.",
       badge1: "Livraison rapide dans les délais",
       badge2: "Devis & Facture Légale Maroc",
       badge3: "Échange direct sur WhatsApp",
       exp_years: "3+ Ans",
-      exp_label: "D'expérience",
+      exp_label: "ans d'expérience",
       location: "Agadir & Tout le Maroc (En ligne)",
       role_badge: "Lead Designer chez SehaLink",
       cta: "Réserver une journée",
@@ -74,7 +74,7 @@ const translations = {
 
     // Audiences
     audiences: {
-      title: "À qui s'adresse cette formule par jour (Per Day) ?",
+      title: "À qui s'adresse cette formule à la journée ?",
       subtitle: "Une solution agile et économique taillée sur mesure pour les entreprises marocaines qui refusent la lourdeur du recrutement traditionnel.",
       card1_badge: "Startups & E-Commerce",
       card1_title: "Fondateurs de Startups & E-commerçants",
@@ -82,7 +82,7 @@ const translations = {
       card1_f1: "Identité de lancement & visuels publicitaires à fort taux de conversion",
       card1_f2: "Génération de vidéos par Intelligence Artificielle et montage professionnel",
       card1_f3: "Devis transparent et Facture officielle pour vos dépenses d'entreprise",
-      
+
       card2_badge: "Agences & Studios",
       card2_title: "Agences de Marketing & Communication",
       card2_desc: "Surcroît d'activité imprévu, deadlines serrées ou client exigeant sans équipe disponible en interne ? J'interviens en marque blanche (White-Label) avec rigueur et autonomie, en vous livrant des fichiers sources impeccables (PSD, AI, PR, AE, Figma).",
@@ -131,19 +131,19 @@ const translations = {
 
     // Services & Packs
     pricing: {
-      title: "Packs & Tarifs par Journée (Sprints Dédiés)",
-      subtitle: "Des formules claires avec réduction immédiate de 30% — Devis préalable et Facture légale inclus.",
-      special_offer: "Offre Spéciale",
-      per_day: "DH / Jour",
-      for_2days: "DH (2 Jours)",
-      save_badge: "Économisez 30%",
+      title: "Packs & Collaboration par Journée (Sprints Dédiés)",
+      subtitle: "Des formules claires et sur-mesure — Devis préalable et Facture légale inclus.",
+      special_offer: "Sur Devis",
+      per_day: "/ Jour",
+      for_2days: "(2 Jours)",
+      save_badge: "Sur devis",
 
       pack1_badge: "Interventions Rapides",
       pack1_title: "Journée Libre (Day Pass)",
       pack1_desc: "Idéal pour liquider une to-do list accumulée, retoucher des supports existants ou concevoir des visuels urgents en 24h.",
-      pack1_old_price: "430 DH",
-      pack1_new_price: "300 DH",
-      pack1_f1: "1 journée de sprint créatif (7 heures dédiées)",
+      pack1_old_price: "",
+      pack1_new_price: "Sur devis",
+      pack1_f1: "1 journée de sprint créatif (6,5 heures nettes)",
       pack1_f2: "Graphisme ou Montage vidéo selon vos priorités",
       pack1_f3: "Ajustements et révisions en direct sur WhatsApp",
       pack1_f4: "Fichiers sources HD & Facture légale",
@@ -151,8 +151,8 @@ const translations = {
       pack2_badge: "Recommandé Agences",
       pack2_title: "Pack Agency Backup",
       pack2_desc: "La formule parfaite pour absorber les pics de charge en agence et livrer vos clients en temps record en marque blanche.",
-      pack2_old_price: "430 DH",
-      pack2_new_price: "300 DH",
+      pack2_old_price: "",
+      pack2_new_price: "Sur devis",
       pack2_f1: "Intervention en marque blanche (White-Label)",
       pack2_f2: "Respect strict des chartes clients et des guidelines",
       pack2_f3: "Livraison des calques natifs (PSD, AI, Premiere, After Effects)",
@@ -160,10 +160,10 @@ const translations = {
 
       pack3_badge: "Nouveaux Produits",
       pack3_title: "Pack Startup Launch",
-      pack3_desc: "Pack intensif de 2 jours (14 heures de production) pour lancer un nouveau produit ou marque avec un pack visuel complet.",
-      pack3_old_price: "860 DH",
-      pack3_new_price: "600 DH",
-      pack3_f1: "2 journées de sprint immersif (14 heures)",
+      pack3_desc: "Pack intensif de 2 jours pour lancer un nouveau produit ou marque avec un pack visuel complet.",
+      pack3_old_price: "",
+      pack3_new_price: "Sur devis",
+      pack3_f1: "2 journées de sprint immersif",
       pack3_f2: "Logo de lancement, typographies & bannières publicitaires",
       pack3_f3: "Packaging 3D réaliste et mockups produits",
       pack3_f4: "2 vidéos Reels générées par IA et montées par logiciels professionnels",
@@ -171,37 +171,37 @@ const translations = {
       pack4_badge: "Réseaux Sociaux",
       pack4_title: "Pack Content 30 Jours",
       pack4_desc: "Deux journées complètes pour produire le calendrier éditorial d'un mois entier sur Instagram, TikTok et Facebook.",
-      pack4_old_price: "860 DH",
-      pack4_new_price: "600 DH",
+      pack4_old_price: "",
+      pack4_new_price: "Sur devis",
       pack4_f1: "2 journées de production de contenu intensif",
       pack4_f2: "15 posts / carrousels créatifs (1080×1350)",
       pack4_f3: "4 Reels vidéo générées par IA et montées par logiciels professionnels",
       pack4_f4: "Organisation complète des fichiers prêts à publier"
     },
 
-    // Interactive Sprint Calculator (Strictly 2 services: Design 300 DH vs 430 DH, Video 350 DH vs 500 DH)
+    // Interactive Sprint Calculator
     calc: {
-      title: "Calculateur de Sprint Personnalisé",
-      subtitle: "Calculez précisément votre investissement selon votre besoin et votre durée avec application automatique de la réduction de 30%.",
+      title: "Estimateur de Sprint Personnalisé",
+      subtitle: "Estimez la durée de votre sprint selon votre besoin et demandez un devis personnalisé.",
       step1: "1. Choisissez le service requis :",
-      opt_design: "Graphic Design (300 DH / jour)",
-      opt_design_note: "300 DH/j au lieu de 430 DH (-30%)",
-      opt_video: "Video Editing & Reels (350 DH / jour)",
-      opt_video_note: "350 DH/j au lieu de 500 DH (-30%)",
-      
+      opt_design: "Graphic Design (Sur devis)",
+      opt_design_note: "Devis personnalisé selon vos livrables",
+      opt_video: "Video Editing & Reels (Sur devis)",
+      opt_video_note: "Devis personnalisé selon la durée et le montage",
+
       step2: "2. Choisissez le nombre de jours (1 à 5 jours) :",
       btn_1day: "1 Jour",
       btn_2days: "2 Jours",
       btn_3days: "3 Jours",
       btn_4days: "4 Jours",
       btn_5days: "5 Jours",
-      
-      summary_heading: "Estimation détaillée de votre sprint :",
-      original_price_label: "Prix standard avant réduction :",
-      discounted_price_label: "Tarif Offre Spéciale (-30%) :",
-      savings_label: "Votre économie immédiate :",
-      taxes_note: "* Tarifs nets avec Devis officiel préalable et Facture légale déductible.",
-      cta_whatsapp_calc: "Commander ce sprint sur WhatsApp"
+
+      summary_heading: "Résumé de votre demande de sprint :",
+      original_price_label: "Formule sélectionnée :",
+      discounted_price_label: "Tarification :",
+      savings_label: "Inclus dans la prestation :",
+      taxes_note: "* Devis officiel préalable et Facture légale déductible inclus.",
+      cta_whatsapp_calc: "Demander un devis sur WhatsApp"
     },
 
     // Portfolio & Projects
@@ -217,13 +217,13 @@ const translations = {
       p1_badge: "Génération IA & Montage Professionnel",
       p1_title: "Spot Promotionnel & Reels Cinématiques — Baklawa.ma",
       p1_client: "Baklawa.ma • E-Commerce Gourmand",
-      p1_desc: "Toulid et génération des plans vidéo par Intelligence Artificielle (IA) et montage par logiciels professionnels en format 9:16 pour TikTok et Instagram Reels : découpage au rythme, étalonnage cinématographique et sound design.",
+      p1_desc: "Création et génération des plans vidéo par Intelligence Artificielle (IA) et montage par logiciels professionnels en format 9:16 pour TikTok et Instagram Reels : découpage rythmé, étalonnage cinématographique et sound design.",
       p1_btn: "Voir la vidéo et les détails ▶",
 
       // Project 2: Social
       p2_badge: "Carrousel Instagram (1080×1350)",
-      p2_title: "Campagne Social Media & Visuels Publicitaires — Nihao Brand",
-      p2_client: "Nihao Brand • Cosmétique & Bien-être",
+      p2_title: "Campagne Social Media & Visuels Publicitaires — Nihao Services",
+      p2_client: "Nihao Services • Études en Chine & Éducation",
       p2_desc: "Conception d'une série de posts au format optimal 1080x1350 : détourage produit sous Photoshop, retouches ombres et lumières, bannières publicitaires Ads générant un engagement de +40%.",
       p2_btn: "Feuilleter les posts (Carrousel) ▶",
 
@@ -240,19 +240,19 @@ const translations = {
       header_tag: "💡 Analyses, Guides & Stratégies Éprouvées",
       header_title: "20 Articles & Guides Pratiques",
       header_desc: "Tout ce que vous devez savoir sur le design graphique, le montage vidéo, le branding au Maroc, les tarifs et l'intelligence artificielle pour faire grandir votre entreprise.",
-    audit_box_tag: "🎯 Audit Gratuit pour Entreprises",
-    audit_box_title: "Votre identité visuelle freine-t-elle vos ventes ?",
-    audit_box_desc: "Identifiez les vraies failles de vos visuels et vidéos en 12 questions et recevez votre bilan officiel pour votre entreprise.",
-    audit_box_btn: "📊 Diagnostiquer votre marque",
+      audit_box_tag: "🎯 Audit Gratuit pour Entreprises",
+      audit_box_title: "Votre identité visuelle freine-t-elle vos ventes ?",
+      audit_box_desc: "Identifiez les vraies failles de vos visuels et vidéos en 12 questions et recevez votre bilan officiel pour votre entreprise.",
+      audit_box_btn: "📊 Diagnostiquer votre marque",
       title: "Articles & Conseils Stratégiques",
       subtitle: "Analyses concrètes et retours d'expérience pour maximiser le ROI de votre communication visuelle au Maroc.",
-      
+
       art1_category: "Stratégie & Entrepreneuriat",
       art1_read_time: "4 min de lecture",
       art1_date: "07 Novembre 2026",
       art1_title: "Pourquoi la formule « Designer par Jour » surpasse le recrutement classique pour les PME au Maroc ?",
       art1_excerpt: "Comparatif économique et opérationnel : comment économiser jusqu'à 60% sur vos coûts créatifs tout en obtenant des résultats en 48h.",
-      
+
       art2_category: "E-Commerce & Vidéo Ads",
       art2_read_time: "5 min de lecture",
       art2_date: "01 Novembre 2026",
@@ -264,8 +264,7 @@ const translations = {
       filter_branding: "Branding",
       filter_video: "Montage Vidéo",
       filter_pricing: "Packs & Tarifs",
-      filter_ecommerce: "E-commerce",
-
+      filter_ecommerce: "E-commerce"
     },
 
     // About Me
@@ -278,21 +277,20 @@ const translations = {
       current_role_desc: "J'occupe actuellement le poste de Designer Graphique principal chez SehaLink, plateforme marocaine innovante spécialisée dans les technologies de santé. J'y conçois l'ensemble des interfaces produit, des chartes de communication médicale et des campagnes publicitaires multicanales.",
       experience_title: "Expériences Clés, Collaboration Flexible & Projets Sous NDA",
       experience_desc: "Au fil de mon parcours, j'ai collaboré sur des projets d'envergure auprès d'acteurs reconnus tels que la plateforme santé SehaLink et l'agence Ocean Connecting, tout en accompagnant diverses entreprises en tant que partenaire créatif indépendant (en toute agilité, hors des contraintes des contrats de salariat traditionnels). Soumis à de stricts accords de confidentialité (NDA) et intervenant régulièrement en marque blanche (White-Label), ces projets reflètent une rigueur absolue et une capacité d'adaptation rapide.",
-      
-timeline_heading: "Chronologie & Jalons Clés :",
-      
+
+      timeline_heading: "Chronologie & Jalons Clés :",
+
       t1_year: "2023 - 2025",
       t1_title: "Graphisme Print & Production Vidéo Intégrale chez Ocean Connecting",
       t1_desc: "Conception de l'ensemble des supports imprimés et marketing, prise en charge de la production vidéo (cadrage, tournage sur site et montage) et pilotage des réseaux sociaux.",
-      
-      t2_year: "2025 - 2027",
+
+      t2_year: "2025 - Présent",
       t2_title: "Refonte UI/UX & Direction Créative chez SehaLink & Digital And Creativity",
       t2_desc: "Rebranding complet de l'écosystème web et mobile from scratch, production de vidéos publicitaires et animations motion design, et élaboration des pitch decks d'entreprise.",
-      
-      t3_year: "2026",
-      t3_title: "Lancement du Modèle « Designer Per Day »",
-      t3_desc: "Suite à une analyse approfondie des besoins réels du marché marocain et pour offrir une alternative agile au salariat rigide, j'ai décidé de lancer cette offre de sprints créatifs dédiés par jour avec facture légale.",
 
+      t3_year: "2026",
+      t3_title: "Lancement du modèle « Designer par Jour »",
+      t3_desc: "Suite à une analyse approfondie des besoins réels du marché marocain et pour offrir une alternative agile au salariat rigide, j'ai décidé de lancer cette offre de sprints créatifs dédiés par jour avec facture légale.",
 
       values_heading: "Mes Principes de Travail :",
       v1_title: "Vitesse d'Exécution & Respect des Délais",
@@ -301,8 +299,8 @@ timeline_heading: "Chronologie & Jalons Clés :",
       v2_desc: "Vous êtes propriétaire exclusif de toutes les créations, incluant les fichiers sources éditables (PSD, AI, PR, AE, Figma).",
       v3_title: "Facturation Transparente & Régularité",
       v3_desc: "Émission systématique d'un devis préalable et d'une facture commerciale officielle pour la comptabilité de votre entreprise.",
-      
-      experience_badge: "🔒 Clause de Confidentialité (NDA) & Marque Blanche",
+
+      experience_badge: "🔒 Clause de Confidentialité (NDA) & Marque Blanche"
     },
 
     // Contact
@@ -310,7 +308,7 @@ timeline_heading: "Chronologie & Jalons Clés :",
       badge: "Parlons de votre projet",
       title: "Contactez-moi & Réservez votre journée",
       subtitle: "Un projet urgent, un lancement de produit ou un besoin de renfort ? Échangeons directement sur WhatsApp ou remplissez le formulaire ci-dessous.",
-      
+
       info_heading: "Coordonnées Directes",
       phone_label: "Téléphone & WhatsApp :",
       email_label: "Adresse Email :",
@@ -321,10 +319,10 @@ timeline_heading: "Chronologie & Jalons Clés :",
 
       wa_direct_btn: "Ouvrir WhatsApp directement",
       form_heading: "Envoyez un message direct",
-      form_name_placeholder: "Ex: Karim  / Startup Maroc",
+      form_name_placeholder: "Ex: Karim / Startup Maroc",
       form_email_placeholder: "karim@exemple.ma",
       form_phone_placeholder: "06 00 00 00 00",
-      form_message_placeholder: "Décrivez brièvement vos besoins créatifs et vos délais...", 
+      form_message_placeholder: "Décrivez brièvement vos besoins créatifs et vos délais...",
 
       payment_heading: "Facturation & Règlements Bancaires au Maroc :",
       payment_desc: "Toutes les prestations font l'objet d'un Devis officiel préalable et d'une Facture commerciale en règle pour votre comptabilité. Règlements acceptés par virement bancaire professionnel :",
@@ -344,7 +342,7 @@ timeline_heading: "Chronologie & Jalons Clés :",
       form_submit: "Envoyer le message & Réserver"
     },
 
-    // FAQ Accordion (100% Translated)
+    // FAQ Accordion
     faq: {
       heading: "Foire Aux Questions",
       title: "Questions Fréquentes",
@@ -358,7 +356,7 @@ timeline_heading: "Chronologie & Jalons Clés :",
       a4: "Nous utilisons les outils d'IA les plus avancés pour générer des séquences ultra-réalistes, des voix off et des visuels de haute qualité, puis nous effectuons le montage, le sound design et l'étalonnage avec les logiciels professionnels de référence (Premiere Pro, After Effects, DaVinci Resolve)."
     },
 
-    // Legal & Footer (100% Translated)
+    // Legal & Footer
     legal: {
       privacy_badge: "Conformité CNDP Maroc",
       privacy_title: "Politique de Confidentialité & Données",
@@ -368,7 +366,7 @@ timeline_heading: "Chronologie & Jalons Clés :",
 
       terms_badge: "Cadre Contractuel Légal",
       terms_title: "Conditions Générales d'Utilisation & de Prestation",
-      terms_p1: "Les présentes conditions régissent l'ensemble des prestations créatives fournies par Hicham Eddarhmoumi sous la formule « Designer par Jour » (Per Day).",
+      terms_p1: "Les présentes conditions régissent l'ensemble des prestations créatives fournies par Hicham Eddarhmoumi sous la formule « Designer par Jour ».",
       terms_p2: "1. Devis & Réservation : Chaque sprint journalier commence après accord sur la to-do list et acceptation formelle du Devis chiffré.",
       terms_p3: "2. Propriété Intellectuelle : Dès le règlement intégral de la facture, le client devient propriétaire exclusif de 100% des droits sur les livrables finaux et les fichiers sources éditables remis.",
       terms_p4: "3. Facturation & Paiement : Les règlements sont effectués par virement bancaire professionnel (CIH Bank / Attijariwafa bank) et donnent lieu à la délivrance d'une facture légale conforme.",
@@ -376,116 +374,63 @@ timeline_heading: "Chronologie & Jalons Clés :",
       back_home: "← Retour à l'accueil",
       footer_rights: "© 2026 Hicham Edd. Tous droits réservés. Devis & Facture Légale Maroc."
     },
-    
-
 
     tarifs: {
-
       page_badge: "Services & Collaboration • Hicham Edd",
-
       page_title: "Choisissez le modèle de collaboration adapté à votre équipe",
-
       page_subtitle: "Deux formules claires et flexibles pour collaborer — basculez entre les sprints horaires et les packs complets ci-dessous.",
-
       tab1: "Services à l'heure & Sprints",
-
       tab2: "Packs & Abonnements",
-
       o1_tag: "Option 01 • Exécution à la demande",
-
       o1_title: "Support à l'heure & Sprints Journaliers Dédiés",
-
       o1_desc: "Payez uniquement le temps de design dédié — idéal pour les mises à jour continues, les déclinaisons publicitaires, les lancements urgents ou vos tâches créatives en attente.",
-
       o1_btn: "Demander un devis horaire →",
-
       o1_c1_title: "⏱️ Support à l'heure à la demande",
-
       o1_c1_badge: "Heures flexibles",
-
       custom_quote: "Sur devis",
-
       per_hour: "/ heure",
-
       o1_c1_desc: "Idéal pour les feuilles de route évolutives, les variantes publicitaires rapides, l'optimisation de pitch decks et la maintenance de marque avec suivi transparent et tarifs dégressifs dès 25h/mois.",
-
       o1_c2_title: "⚡ Sprint Journalier Dédié",
-
       o1_c2_badge: "6,5 heures nettes",
-
       per_sprint_day: "/ jour de sprint",
-
       o1_c2_desc: "Concentration à 100% sur votre marque durant une journée complète de production — idéal pour livrer des bannières de lancement, carrousels sociaux ou écrans UI en 24h.",
-
       o1_g1_t: "⚡ Zéro engagement long terme",
-
       o1_g1_d: "Ajustez vos heures ou jours de sprint à la hausse ou à la baisse selon vos besoins.",
-
       o1_g2_t: "📁 100% Propriété des fichiers sources",
-
       o1_g2_d: "Recevez vos exports web/print ainsi que les fichiers sources organisés (PSD, AI, Figma).",
-
       o1_g3_t: "🔒 Facture officielle & NDA",
-
       o1_g3_d: "Paiement sécurisé avec devis, facture légale officielle et accord de confidentialité (NDA).",
-
       o2_tag: "Option 02 • Packs Structurés",
-
       o2_title: "Packs Créatifs & Abonnements Mensuels",
-
       o2_desc: "Des formules clés en main conçues pour les lancements de produits, la production sociale mensuelle et le support en marque blanche pour les agences.",
-
       o2_btn: "Demander un devis pack →",
-
       o2_p1_t: "🚀 Pack Lancement Startup",
-
-      o2_p1_b: "Sprint 2 jours",
-
+      o2_p1_b: "Sprint 2 jours • Sur devis",
       o2_p1_d: "Identité prête pour le lancement, système typographique, kit de bannières publicitaires et mockups 3D réalistes livrés en 48 heures.",
-
       o2_p2_t: "📱 Pack Contenu 30 Jours",
-
-      o2_p2_b: "15+ Créas",
-
+      o2_p2_b: "15+ Créas • Sur devis",
       o2_p2_d: "Un mois complet de posts 1080×1350 cohérents, carrousels éducatifs et visuels promotionnels organisés et prêts à être programmés.",
-
       o2_p3_t: "🔄 Abonnement Créatif Mensuel",
-
-      o2_p3_b: "Priorité continue",
-
+      o2_p3_b: "Priorité continue • Sur devis",
       o2_p3_d: "Réservez des jours de production dédiés chaque mois (2, 4 ou 8 jours) pour votre design, pitch decks et campagnes avec suivi hebdomadaire.",
-
       o2_p4_t: "🏢 Support Agence en Marque Blanche",
-
-      o2_p4_b: "NDA strict",
-
+      o2_p4_b: "NDA strict • Sur devis",
       o2_p4_d: "Renfort fiable pour les agences marketing — respect strict des chartes clients et livraison de fichiers sources natifs impeccables.",
-
       o2_proc_title: "Comment démarrer ?",
-
       o2_s1_k: "01 • Découverte",
-
       o2_s1_t: "Cadrage du besoin",
-
       o2_s1_d: "Échange rapide sur WhatsApp ou par e-mail pour aligner vos livrables, objectifs et délais.",
-
       o2_s2_k: "02 • Proposition",
-
       o2_s2_t: "Devis sur mesure",
-
       o2_s2_d: "Recevez une proposition écrite claire avec un périmètre transparent et des jalons fixes.",
-
       o2_s3_k: "03 • Livraison",
-
       o2_s3_t: "Production & Remise",
-
       o2_s3_d: "Aperçus en direct, ajustements rapides et remise finale des exports, sources et facture.",
-
       cta_heading: "Prêt à démarrer ? Contactez-moi directement sur WhatsApp",
-
       cta_wa_btn: "Contacter sur WhatsApp"
+    },
 
-    },    case_dc: {
+    case_dc: {
       back_btn: "← Retour au Portfolio",
       agency_badge: "Expérience Agence • Digital & Creativity (Casablanca)",
       hero_eyebrow: "Collaboration professionnelle avec une grande agence de communication",
@@ -499,18 +444,21 @@ timeline_heading: "Chronologie & Jalons Clés :",
       kpi3_val: "Social Media & Ads",
       kpi4_label: "Niveau",
       kpi4_val: "Marques Nationales & Mondiales",
+      stat1_label: "marques",
+      stat2_label: "créations",
+      stat3_label: "& Retainer",
       showcase_eyebrow: "Sélectionnez un client pour voir les créations",
       showcase_title: "Exemples de posts réalisés par marque (6 visuels par client)",
       showcase_desc: "Cliquez sur le nom de n'importe quelle entreprise ou marque pour afficher instantanément ses 6 créations.",
       posts_count_badge: "6 créations sélectionnées",
-      cta_badge: "Partenariat Agences & Entreprises (White-Label / Per Day)",
+      cta_badge: "Partenariat Agences & Entreprises (White-Label / À la journée)",
       cta_title: "Vous êtes une agence ou une entreprise et cherchez un designer aux standards des grandes agences ?",
       cta_desc: "Contactez-moi directement sur WhatsApp pour collaborer à la journée ou en forfait mensuel avec Devis & Facture légale.",
-      cta_whatsapp: "Discuter sur WhatsApp 📲",
+      cta_whatsapp: "Échanger sur WhatsApp • 06 53 34 25 03",
       cta_back: "Retour au Portfolio"
-    },   
+    },
 
-case_nihao: {
+    case_nihao: {
       back_btn: "← Retour au Portfolio",
       badge: "Étude de Cas • Pack Mensuel & Social Media — Nihao Services",
       hero_eyebrow: "Éducation Internationale & Recrutement Étudiants — Chine",
@@ -569,12 +517,12 @@ case_nihao: {
       cta_title: "Vous souhaitez alimenter vos campagnes chaque mois avec un partenaire créatif réactif sous 24h ?",
       cta_desc: "Confiez-moi la direction artistique de vos réseaux sociaux en Pack Mensuel continu : envoyez vos briefs au fil de vos actualités et recevez des visuels prêts à convertir.",
       cta_box: '<strong class="text-brand-gold">Demander un devis sur-mesure :</strong> Analyse rapide de votre feed actuel et proposition de Pack Mensuel adaptée à votre volume sous 24 h.',
-      cta_whatsapp: "Échanger directement sur WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "Échanger sur WhatsApp • 06 53 34 25 03",
       cta_quote: "Demander un devis sur-mesure",
       cta_back: "Retour au Portfolio"
     },
 
-case_rentech_posts: {
+    case_rentech_posts: {
       back_btn: "← Retour au Portfolio",
       badge: "Étude de Cas • Campagne Social Media SaaS B2B — Rentech",
       hero_eyebrow: "SaaS Automobile Maroc • Logiciel de Gestion de Flotte",
@@ -628,12 +576,12 @@ case_rentech_posts: {
       cta_title: "Vous lancez une campagne B2B ou SaaS et cherchez des visuels orientés conversion ?",
       cta_desc: "Transformons les fonctionnalités de votre produit en arguments visuels percutants, avec un prototype validé rapidement et une livraison groupée prête à diffuser.",
       cta_box: '<strong class="text-brand-gold">Demander un devis sur-mesure :</strong> Cadrage rapide de votre campagne et proposition créative sous 24 h.',
-      cta_whatsapp: "Échanger directement sur WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "Échanger sur WhatsApp • 06 53 34 25 03",
       cta_video: "Voir l'étude de cas Vidéo Rentech →",
       cta_back: "Retour au Portfolio"
     },
 
-case_sehalink_design: {
+    case_sehalink_design: {
       back_btn: "← Retour au Portfolio",
       badge: "Étude de Cas • Direction Artistique & Social Media — SehaLink",
       hero_eyebrow: "Startup HealthTech Maroc • Partenariat Créatif Continu",
@@ -690,14 +638,14 @@ case_sehalink_design: {
       cta_title: "Vous lancez ou développez une startup et cherchez un designer dédié sur tous vos supports ?",
       cta_desc: "Social media, Pitch Decks investisseurs, montage vidéo ou identité de marque : construisons un accompagnement continu qui élève la crédibilité de votre projet.",
       cta_box: '<strong class="text-brand-gold">Demander un devis sur-mesure :</strong> Échange rapide sur vos objectifs et proposition d\'accompagnement créatif sous 24 h.',
-      cta_whatsapp: "Échanger directement sur WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "Échanger sur WhatsApp • 06 53 34 25 03",
       cta_uiux: "Voir l'étude de cas UI/UX SehaLink →",
       cta_back: "Retour au Portfolio"
     },
 
-case_sehalink_uiux: {
+    case_sehalink_uiux: {
       back_btn: "← Retour au Portfolio",
-      badge: "Étude de Cas 01 • UI/UX Web & Mobile — SehaLink",
+      badge: "Étude de Cas 02 • UI/UX Web & Mobile — SehaLink",
       hero_eyebrow: "Plateforme HealthTech Maroc — En Production (2026)",
       hero_title: '<span class="text-brand-gold">SehaLink</span> — Architecture UI/UX complète pour site web et application médicale',
       hero_desc: 'Conception intégrale de l\'expérience patient et praticien (<strong class="text-white">Web + App Mobile</strong>) pour la plateforme <strong class="text-brand-gold">SehaLink</strong> : de la téléconsultation vidéo sécurisée à la gestion des dossiers médicaux et factures — aujourd\'hui officiellement en ligne.',
@@ -761,14 +709,14 @@ case_sehalink_uiux: {
       cta_title: "Vous concevez une plateforme SaaS ou une application mobile et cherchez un UI/UX orienté conversion ?",
       cta_desc: "Visitez SehaLink en production ou échangeons directement sur votre produit pour bâtir des interfaces claires, rassurantes et prêtes pour le développement.",
       cta_box: '<strong class="text-brand-gold">Demander un devis sur-mesure :</strong> Audit rapide de vos parcours utilisateurs et proposition d\'architecture UI/UX sous 24 h.',
-      cta_whatsapp: "Échanger directement sur WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "Échanger sur WhatsApp • 06 53 34 25 03",
       cta_visit: "<span>Visiter SehaLink</span><span>↗</span>",
       cta_back: "Retour au Portfolio"
     },
 
     case_rentech_video: {
       back_btn: "← Retour au Portfolio",
-      badge: "Étude de Cas 03 • Projet Rentech",
+      badge: "Étude de Cas Vidéo • Projet Rentech",
       hero_title: 'Coulisses de la vidéo publicitaire <span class="text-brand-gold">Rentech</span>',
       hero_subtitle: "Production complète d'une vidéo publicitaire pour le logiciel de gestion d'agences de location au Maroc : du script et voix-off IA au montage, étalonnage et export final.",
       video_tag: "Résultat Final • 1080×1350",
@@ -815,11 +763,11 @@ case_sehalink_uiux: {
       cta_badge: "Production de Vidéos Publicitaires",
       cta_title: "Vous voulez une vidéo publicitaire professionnelle comme celle-ci pour votre projet ?",
       cta_desc: "Contactez-moi directement sur WhatsApp pour travailler sur le script, la génération des scènes et le montage complet avec Devis & Facture légale.",
-      cta_whatsapp: "Commander une vidéo sur WhatsApp 📲",
+      cta_whatsapp: "Commander une vidéo sur WhatsApp • 06 53 34 25 03",
       cta_back: "Retour au Portfolio"
     },
 
-portfolio_v2: {
+    portfolio_v2: {
       eyebrow: "Portfolio & Études de Cas",
       title: "Réalisations & Études de Cas",
       subtitle: "Explorez d'un côté mes galeries multi-marques en production agence, et de l'autre mes études de cas détaillées en UI/UX, E-commerce et Social Media.",
@@ -828,7 +776,7 @@ portfolio_v2: {
       sec1_eyebrow: "Section 01 • Portfolio",
       sec1_title: "Galeries & Collaborations Agence",
       sec1_desc: "Production visuelle à grande échelle en marque blanche et retainer pour des marques internationales et leaders locaux.",
-      dc_badge: "Agence • 7+ Marques",
+      dc_badge: "Agence • 9 Marques",
       dc_stats: "100+ créations • 6 secteurs",
       dc_eyebrow: "Expérience Agence (Casablanca) • White-Label & Retainer",
       dc_title: "Digital & Creativity — Portfolio Multi-Marques",
@@ -838,7 +786,7 @@ portfolio_v2: {
       sec2_title: "Problèmes Business, Décisions Design & Résultats",
       sec2_desc: "Analyse détaillée de chaque projet : défis clients, architecture UX/CRO, piliers créatifs et livrables finaux.",
       dupuis_badge: "Étude de Cas 01 • E-Commerce & CRO",
-      dupuis_eyebrow: "Architecture E-Commerce de Luxe (Suisse / Europe)",
+      dupuis_eyebrow: "Architecture E-Commerce de Luxe (Canada / Québec)",
       dupuis_title: "DUPUIS — Refonte UI/UX & Conversion",
       dupuis_meta: "UI/UX Design • Desktop & Mobile • Fiches Produits & Checkout",
       dupuis_desc: "Refonte complète du parcours d'achat et de la direction artistique e-commerce pour maximiser la confiance et le taux de conversion sur un positionnement haut de gamme.",
@@ -866,23 +814,8 @@ portfolio_v2: {
       cta_badge: "Disponible cette semaine • Devis & Facture Légale Maroc",
       cta_title: "Un projet UI/UX, E-commerce ou une campagne Social Media à lancer rapidement ?",
       cta_desc: "Discutons de vos objectifs sur WhatsApp pour cadrer votre besoin et démarrer avec un sprint dédié ou un accompagnement mensuel.",
-      cta_whatsapp: "Discuter sur WhatsApp (+212 6 53 34 25 03) 📲",
-      cta_services: "Voir les Services & Tarifs →"
-    },
-  
-    case_dc: {
-      back_btn: "← Retour au Portfolio",
-      agency_badge: "Portfolio Agence • Digital & Creativity (Casablanca)",
-      hero_title: 'Collaboration Agence — <span class="text-brand-gold">Digital & Creativity</span>',
-      hero_desc: "Production créative continue (posts social media, carrousels & vidéos) pour les marques de l'agence.",
-      stat1_label: "marques",
-      stat2_label: "créations",
-      stat3_label: "& Retainer",
-      cta_badge: "Partenariat Agences & Marques Premium",
-      cta_title: "Vous cherchez un partenaire créatif capable de produire à la hauteur de vos marques ?",
-      cta_desc: "Discutons de vos besoins en direction artistique, campagnes social media ou accompagnement white-label sur-mesure.",
-      cta_whatsapp: "Demander un devis sur WhatsApp 📲",
-      cta_back: "Retour au Portfolio"
+      cta_whatsapp: "Échanger sur WhatsApp • 06 53 34 25 03",
+      cta_services: "Voir les Services & Solutions →"
     },
 
     case_dupuis: {
@@ -950,16 +883,13 @@ portfolio_v2: {
       cta_title: "Vous développez une marque e-commerce premium ou préparez une refonte orientée conversion ?",
       cta_desc: "Concevons une interface qui élève votre image de marque, rassure vos clients dès la première seconde et augmente durablement votre panier moyen.",
       cta_box: '<strong class="text-brand-gold">Demander un devis sur-mesure :</strong> Audit rapide de votre tunnel produit et proposition d\'architecture UI/UX sous 24 h.',
-      cta_whatsapp: "Échanger directement sur WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "Échanger sur WhatsApp • 06 53 34 25 03",
       cta_quote: "Demander un devis sur-mesure",
       cta_back: "Retour au Portfolio"
-    },
-
-    
-    
+    }
   },
 
-  // =========================================================================
+// =========================================================================
   // الدارجة المغربية (MOROCCAN DARIJA)
   // =========================================================================
   darija: {
@@ -969,10 +899,10 @@ portfolio_v2: {
     flag: "🇲🇦",
     siteTitle: "هشام الدغمومي | ديزاينر ومونتير فيديو بالنهار فالمغرب",
     translatingText: "جاري الترجمة إلى الدارجة المغربية...",
-    
+
     // Top Announcement Bar
-    announcement: "🔥 عرض خاص: تخفيض 30% صالح لمدة 30 يوم ابتداءً من 15 نونبر 2026! مع Devis و Facture قانونية",
-    
+    announcement: "⚡ متاح هاد الأسبوع للمشاريع الجديدة • عرض ثمن مسبق (Devis) وفاتورة قانونية فالمغرب",
+
     // Navigation (Must be whitespace-nowrap on single line)
     nav: {
       home: "الرئيسية",
@@ -981,14 +911,14 @@ portfolio_v2: {
       blog: "المقالات",
       about: "من أنا",
       contact: "اتصل بي",
-      challenge: " تحدي الإبداع"
+      challenge: "🏆 تحدي الإبداع"
     },
-    
+
     // CTAs
     cta: {
       whatsapp: "واتساب مباشر",
-    download_cert: "📥 احتفظ بالشهادة (تحميل كصورة)",
-      view_packs: "شوف الباقات والأثمنة",
+      download_cert: "📥 احتفظ بالشهادة (تحميل كصورة)",
+      view_packs: "شوف الخدمات",
       free_quote: "طلب Devis مسبق",
       discuss_project: "نهضرو فالمشروع ديالك",
       book_sprint: "حجز هاد السبرينت",
@@ -1001,13 +931,13 @@ portfolio_v2: {
       view_brandbook: "الاطلاع على الهوية (10 سلايدات)",
       send_message: "إرسال الرسالة وحجز الموعد"
     },
-    
+
     // Hero Section
     hero: {
       online_status: "أونلاين • متاح هاد الأسبوع للمشاريع الجديدة",
       badge: "⚡ ديزاينر ومونتير فيديو بالنهار للـ Startups والوكالات فالمغرب",
       title_part1: "تخدم مع ديزاينر بالنهار",
-      title_part2: "(Per Day) بلا التزامات طويلة الأمد",
+      title_part2: "بلا التزامات طويلة الأمد",
       subtitle: "عندك إطلاق منتوج، حملات إعلانية، توليد الفيديوهات بالذكاء الاصطناعي والمونتاج ببرامج المونتاج الاحترافية، ولا ضغط مفاجئ فالوكالة مع زبون مزروب؟ كنخدم معك بنظام الأيام المركزة: تركيز كامل، تواصل فالحين، Devis رسمي مسبق، وفاتورة قانونية (Facture) لضبط حسابات ومصاريف شركتك.",
       badge1: "تسليم سريع فالموعد المحدد",
       badge2: "Devis و Facture قانونية فالمغرب",
@@ -1016,26 +946,27 @@ portfolio_v2: {
       exp_label: "د الخبرة",
       location: "أكادير والمغرب كامل (أونلاين)",
       role_badge: "Lead Designer فمنصة SehaLink",
-      whatsapp_btn: "تواصل فـ واتساب 0653342503",
-      audit_btn: "تشخيص علامتك التجارية"
+      cta: "حجز نهار ديال الخدمة",
+      whatsapp_btn: "تواصل فـ واتساب 06 53 34 25 03",
+      audit_btn: "📊 تشخيص علامتك التجارية"
     },
 
     // Tools Ticker
     tools: {
-      heading: "البرامج والأدوات اللي كنخدم بيهم "
+      heading: "البرامج والأدوات اللي كنخدم بيهم"
     },
 
     // Audiences
     audiences: {
-      title: "شكون اللي صالحة ليه هاد الخدمة بالنهار (Per Day)؟",
-      subtitle: "حلول عملية مقادة  للشركات والماركات اللي ما باغيّاش تدخل فصداع التوظيف التقليدي ومصاريف الرواتب الثابتة.",
+      title: "شكون اللي صالحة ليه هاد الخدمة بالنهار؟",
+      subtitle: "حلول عملية مقادة للشركات والماركات اللي ما باغيّاش تدخل فصداع التوظيف التقليدي ومصاريف الرواتب الثابتة.",
       card1_badge: "Startups & التجارة الإلكترونية",
       card1_title: "أصحاب الـ Startups ومتاجر الإيكوميرس",
       card1_desc: "عندك إطلاق براند جديدة، حملة إعلانية، ومحتاج باكاجينغ 3D، وبوستات وبانيرات ديال شهر كامل، مع توليد الفيديوهات بالذكاء الاصطناعي والمونتاج ببرامج المونتاج فـ 48 ساعة فقط؟ بلا ما تخلص راتب شهري ومصاريف CNSS، كنعطيك تركيز 100% باش تكون واجد فالسوق بسرعة وتبدا المبيعات.",
       card1_f1: "هوية إطلاق المنتوج وتصاميم إعلانات تجيب المبيعات",
       card1_f2: "توليد الفيديوهات بالذكاء الاصطناعي والمونتاج ببرامج المونتاج",
       card1_f3: "Devis واضح وفاتورة قانونية (Facture) تخصمها من مصاريف شركتك",
-      
+
       card2_badge: "الوكالات واستوديوهات الإشهار",
       card2_title: "أصحاب وكالات الـ Marketing والـ Communication",
       card2_desc: "طاح عليكم ضغط مفاجئ، كليان مزروب، ومحتاج يد إضافية محترفة تعاونك تسالي الـ Deadlines؟ كنخدم معك بنظام White-Label (ماركة بيضاء)، كانكون متاح فالحين، وكنسلمك الملفات المفتوحة كاملة (PSD, AI, Premiere, After Effects, Figma) باش تبقى وكالتك ديما فالمستوى.",
@@ -1084,19 +1015,19 @@ portfolio_v2: {
 
     // Services & Packs
     pricing: {
-      title: "الباقات وعروض الأيام (Packs & Tarifs)",
-      subtitle: "عروض واضحة بنظام الأيام مع تخفيض 30% فوري — Devis مسبق وفاتورة قانونية مضمونة.",
-      special_offer: "عرض خاص",
-      per_day: "درهم / نهار",
-      for_2days: "درهم (يومين)",
-      save_badge: "توفير 30%",
+      title: "الباقات وصيغ التعاون بالأيام (Packs & Services)",
+      subtitle: "عروض واضحة ومفصلة على حساب مشروعك — Devis مسبق وفاتورة قانونية مضمونة.",
+      special_offer: "عرض ثمن",
+      per_day: "/ نهار",
+      for_2days: "(يومين)",
+      save_badge: "عرض ثمن (Devis)",
 
       pack1_badge: "للمشاريع السريعة",
       pack1_title: "اليوم الحر (Day Pass)",
       pack1_desc: "مثالي لتصفية قائمة مهام متراكمة (To-Do List)، تعديل تصاميم سابقة، أو تجهيز بوستات إعلانية مستعجلة فـ 24 ساعة.",
-      pack1_old_price: "430 درهم",
-      pack1_new_price: "300 درهم",
-      pack1_f1: "نهار كامل د الخدمة المركزة (7 ساعات مخصصة)",
+      pack1_old_price: "",
+      pack1_new_price: "عرض ثمن (Devis)",
+      pack1_f1: "نهار كامل د الخدمة المركزة (6.5 ساعات صافية)",
       pack1_f2: "غرافيك ديزاين أو مونتاج فيديو حسب أولوياتك",
       pack1_f3: "تعديلات وتواصل مباشر وسريع فواتساب",
       pack1_f4: "ملفات مفتوحة بجودة عالية + Facture رسمية",
@@ -1104,8 +1035,8 @@ portfolio_v2: {
       pack2_badge: "الأكثر طلباً للوكالات",
       pack2_title: "Pack Agency Backup",
       pack2_desc: "الباقة المفضلة للوكالات لتفريج ضغط الـ Deadlines وتسيير مشاريع العملاء المستعجلة بنظام White-Label فوري.",
-      pack2_old_price: "430 درهم",
-      pack2_new_price: "300 درهم",
+      pack2_old_price: "",
+      pack2_new_price: "عرض ثمن (Devis)",
       pack2_f1: "خدمة بنظام الماركة البيضاء (White-Label)",
       pack2_f2: "احترام صارم لشارتر ودليل بصرية العميل",
       pack2_f3: "تسليم ملفات العمل المفتوحة (PSD, AI, PR, AE)",
@@ -1113,10 +1044,10 @@ portfolio_v2: {
 
       pack3_badge: "إطلاق منتوج جديد",
       pack3_title: "Pack Startup Launch",
-      pack3_desc: "يومان ديال الخدمة المركزة (14 ساعة إنتاج) لإطلاق منتوج أو براند جديدة بكل ما كتحتاجه من تصاميم، باكاجينغ وإعلانات.",
-      pack3_old_price: "860 درهم",
-      pack3_new_price: "600 درهم",
-      pack3_f1: "يومين ديال الخدمة المركزة (14 ساعة إنتاج)",
+      pack3_desc: "يومان ديال الخدمة المركزة لإطلاق منتوج أو براند جديدة بكل ما كتحتاجه من تصاميم، باكاجينغ وإعلانات.",
+      pack3_old_price: "",
+      pack3_new_price: "عرض ثمن (Devis)",
+      pack3_f1: "يومين ديال الخدمة المركزة",
       pack3_f2: "لوغو الإطلاق، تيبوغرافي، وبانيرات إعلانية",
       pack3_f3: "تصميم باكاجينغ وموكاب ثلاثي الأبعاد واقعي",
       pack3_f4: "2 فيديوهات ريلز بتوليد الفيديوهات بالذكاء الاصطناعي والمونتاج ببرامج المونتاج",
@@ -1124,37 +1055,37 @@ portfolio_v2: {
       pack4_badge: "محتوى شهر كامل",
       pack4_title: "Pack Content 30 Jours",
       pack4_desc: "يومان كاملان لتجهيز جدول محتوى شهر كامل لمنصات إنستغرام، تيك توك وفيسبوك جاهز للنشر مباشرة.",
-      pack4_old_price: "860 درهم",
-      pack4_new_price: "600 درهم",
+      pack4_old_price: "",
+      pack4_new_price: "عرض ثمن (Devis)",
       pack4_f1: "يومين ديال إنتاج المحتوى السوشيال ميديا",
       pack4_f2: "15 بوست وكاروسيل احترافي (1080×1350)",
       pack4_f3: "4 ريلز بتوليد الفيديوهات بالذكاء الاصطناعي والمونتاج ببرامج المونتاج",
       pack4_f4: "تنظيم وترتيب الملفات لتسهيل النشر اليومي"
     },
 
-    // Interactive Sprint Calculator (Strictly 2 services: Design 300 DH vs 430 DH, Video 350 DH vs 500 DH)
+    // Interactive Sprint Calculator
     calc: {
-      title: "الآلة الحاسبة التفاعلية لتقدير تكلفة الأيام",
-      subtitle: "احسب بالضبط تكلفة السبرينت ديالك على حسب الخدمة وعدد الأيام مع تطبيق تخفيض 30% فالحين.",
+      title: "مقدّر السبرينت المخصص",
+      subtitle: "قدّر مدة السبرينت ديالك على حسب الخدمة وعدد الأيام واطلب عرض ثمن مخصص.",
       step1: "1. اختار الخدمة اللي محتاجها فالمشروع ديالك :",
-      opt_design: "غرافيك ديزاين (300 درهم / نهار)",
-      opt_design_note: "300 درهم للنهار بلاصة 430 درهم (-30%)",
-      opt_video: "فيديو إيديتينغ وريلز (350 درهم / نهار)",
-      opt_video_note: "350 درهم للنهار بلاصة 500 درهم (-30%)",
-      
+      opt_design: "غرافيك ديزاين (عرض ثمن)",
+      opt_design_note: "عرض ثمن مخصص حسب متطلبات مشروعك",
+      opt_video: "فيديو إيديتينغ وريلز (عرض ثمن)",
+      opt_video_note: "عرض ثمن مخصص حسب مدة الفيديو والمونتاج",
+
       step2: "2. حدد عدد الأيام اللي باغي تحجز فيها (من 1 إلى 5 أيام) :",
       btn_1day: "1 نهار",
       btn_2days: "2 أيام",
       btn_3days: "3 أيام",
       btn_4days: "4 أيام",
       btn_5days: "5 أيام",
-      
-      summary_heading: "تفاصيل السعر التقديري للسبرينت ديالك :",
-      original_price_label: "السعر الأصلي العادي (قبل التخفيض) :",
-      discounted_price_label: "سعر العرض الخاص الحالي (-30%) :",
-      savings_label: "المبلغ اللي وفرتيه فهاد العرض :",
-      taxes_note: "* السعر النهائي يتضمن Devis مسبق وفاتورة رسمية (Facture) قانونية قابلة للخصم الضريبي.",
-      cta_whatsapp_calc: "حجز بهاد السعر فواتساب مباشرة"
+
+      summary_heading: "ملخص طلب السبرينت ديالك :",
+      original_price_label: "الصيغة المختارة :",
+      discounted_price_label: "التسعير :",
+      savings_label: "مشمول في الخدمة :",
+      taxes_note: "* يتضمن Devis مسبق وفاتورة رسمية (Facture) قانونية قابلة للخصم الضريبي.",
+      cta_whatsapp_calc: "اطلب عرض ثمن فواتساب مباشرة"
     },
 
     // Portfolio & Projects
@@ -1175,9 +1106,9 @@ portfolio_v2: {
 
       // Project 2: Social
       p2_badge: "كاروسيل إنستغرام (1080×1350)",
-      p2_title: "إطلاق حملة سوشيال ميديا وبوستات إعلانية — Nihao Brand",
-      p2_client: "Nihao Brand • ماركة عناية وتجميل",
-      p2_desc: "تصميم 18 بوست وكاروسيل بمقاس 1080x1350 الموصى به: تفريغ احترافي للمنتوجات بفوتوشوب، ضبط الإضاءة والظلال، وصناعة بصرية رفعت من التفاعل بنسبة تفوق 40%.",
+      p2_title: "إطلاق حملة سوشيال ميديا وبوستات إعلانية — Nihao Services",
+      p2_client: "Nihao Services • الدراسة فالصين والتعليم",
+      p2_desc: "تصميم سلسلة من البوستات والكاروسيلات بمقاس 1080x1350 الموصى به: تفريغ احترافي للمنتوجات بفوتوشوب، ضبط الإضاءة والظلال، وصناعة بصرية رفعت من التفاعل بنسبة تفوق 40%.",
       p2_btn: "تصفح البوستات (كاروسيل) ▶",
 
       // Project 3: Branding
@@ -1193,25 +1124,25 @@ portfolio_v2: {
       header_tag: "💡 مقالات وأدلة استراتيجية عملية",
       header_title: "20 مقال ودليل عملي للشركات",
       header_desc: "كل ما كتحتاج تعرفو على الجرافيك ديزاين، مونتاج الفيديو، الهوية البصرية فالمغرب، الأسعار والذكاء الاصطناعي باش تطور مشروعك.",
-    audit_box_tag: "🎯 تدقيق مجاني للمشاريع",
-    audit_box_title: "واش هويتك وإعلاناتك الحالية كتضيع عليك مبيعات؟",
-    audit_box_desc: "اكتشف المشاكل الحقيقية فالتصاميم والفيديوهات ديالك فـ 12 سؤالاً فقط، وخذ تقرير تدقيق وشهادة لشركتك.",
-    audit_box_btn: "📊 تشخيص علامتك التجارية مجاناً",
+      audit_box_tag: "🎯 تدقيق مجاني للمشاريع",
+      audit_box_title: "واش هويتك وإعلاناتك الحالية كتضيع عليك مبيعات؟",
+      audit_box_desc: "اكتشف المشاكل الحقيقية فالتصاميم والفيديوهات ديالك فـ 12 سؤالاً فقط، وخذ تقرير تدقيق وشهادة لشركتك.",
+      audit_box_btn: "📊 تشخيص علامتك التجارية مجاناً",
       title: "مقالات ونصائح لأصحاب الشركات والوكالات",
       subtitle: "نصائح وتجارب عملية فالتصميم، إعلانات السوشيال ميديا، والمونتاج لزيادة أرباح مشروعك فالمغرب.",
-      
+
       art1_category: "استراتيجية وتسيير الشركات",
       art1_read_time: "4 دقائق قراءة",
       art1_date: "07 نونبر 2026",
       art1_title: "علاش خدمة «ديزاينر بالنهار» أحسن للـ Startups والشركات الصغرى فالمغرب من التوظيف التقليدي؟",
       art1_excerpt: "مقارنة مالية وعملية: كيفاش تقدر شركة صغرى توفر أكثر من 60% من مصاريف التصميم وتحصل على نتائج فورية فـ 48 ساعة فقط.",
-      
+
       art2_category: "إيكوميرس وفيديوهات إعلانية",
       art2_read_time: "5 دقائق قراءة",
       art2_date: "01 نونبر 2026",
       art2_title: "5 أسرار فمونتاج الريلز والتيك توك كتضاعف مبيعات المتاجر الإلكترونية فالمغرب",
       art2_excerpt: "كيفاش دير توليد الفيديوهات بالذكاء الاصطناعي والمونتاج ببرامج المونتاج باش توقف الزائر فالـ 3 ثواني الأولى ويقنعو يضغط على الشراء مباشرة.",
-      
+
       search_placeholder: "قلب على شي مقال...",
       filter_all: "الكل (20)",
       filter_branding: "الهوية البصرية",
@@ -1221,35 +1152,30 @@ portfolio_v2: {
     },
 
     // About Me
-    about: {    },
-
-    // About Me
     about: {
       badge: "المسار المهني والرؤية الإبداعية",
-      title: "هشام الدغمومي",
+      title: "هشام الدغمومي (Hicham Edd)",
       subtitle: "مصمم جرافيك ومونتير فيديو محترف مقيم بأكادير، كنخدم مع الشركات والمقاولات والوكالات فجميع مدن المغرب.",
       intro: "شغوف بالجمع بين التصميم الإبداعي الجذاب والنتائج التسويقية الملموسة، مع توليد الفيديوهات بالذكاء الاصطناعي والمونتاج ببرامج المونتاج. مع أكثر من 3 سنوات من الخبرة فالمجال، ساعدت مقاولات ناشئة، براندات تجارة إلكترونية، ووكالات تواصل باش يبنيو هويات بصرية قوية.",
-      current_role_title: " التركيز الحالي : شريك إبداعي لإطلاق ومواكبة المشاريع الناشئة",
-      current_role_desc: "كنشغل حالياً منصب مصمم جرافيك رئيسي كنركّز حالياً على مرافقة أصحاب المشاريع والشركات الناشئة (Startups) ورواد الأعمال فالمغرب، من خلال بناء الهويات البصرية المتكاملة، وتجهيز المواد الإعلانية، ومونتاج الفيديوهات التسويقية لضمان إطلاق منتجاتهم وحملاتهم بأعلى جودة وسرعة.",
-      experience_title: " تجارب مع منصات رائدة، وكالات، وتعاون حر (NDA)",
-      experience_desc: " خلال مساري المهني، اشتغلت على مشاريع إبداعية مع علامات بارزة بحال منصة SehaLink الصحية ووكالة التسويق Ocean Connecting، إلى جانب تعاوني المستمر مع مقاولات وشركات أخرى بنظام العمل الحر والمرن على حسب الطلب (خارج قيود عقود التوظيف التقليدية). وبحكم التزامي باتفاقيات الحفاظ على السرية (NDA) والعمل بنظام الماركة البيضاء (White-Label)، العديد من هاد المشاريع الكبرى كتدوز في سرية تامة وكتبين دقة وجودة التنفيذ.",
-      
+      current_role_title: "التركيز الحالي : شريك إبداعي لإطلاق ومواكبة المشاريع الناشئة",
+      current_role_desc: "كنشغل حالياً منصب المصمم الغرافيكي الرئيسي فمنصة SehaLink المغربية المتخصصة فالتكنولوجيا الصحية، فين كنصمم واجهات المنتوج، الهوية التواصلية الطبية، والحملات الإعلانية متعددة القنوات، مع مواكبة المشاريع والشركات الناشئة (Startups) فبناء هويتها البصرية.",
+      experience_title: "تجارب مع منصات رائدة، وكالات، وتعاون حر (NDA)",
+      experience_desc: "خلال مساري المهني، اشتغلت على مشاريع إبداعية مع علامات بارزة بحال منصة SehaLink الصحية ووكالة التسويق Ocean Connecting، إلى جانب تعاوني المستمر مع مقاولات وشركات أخرى بنظام العمل الحر والمرن على حسب الطلب (خارج قيود عقود التوظيف التقليدية). وبحكم التزامي باتفاقيات الحفاظ على السرية (NDA) والعمل بنظام الماركة البيضاء (White-Label)، العديد من هاد المشاريع الكبرى كتدوز في سرية تامة وكتبين دقة وجودة التنفيذ.",
+
       timeline_heading: "أبرز محطات وإنجازات المسار المهني :",
-      
+
       t1_year: "2023 - 2025",
       t1_title: "تصميم المطبوعات والإنتاج المرئي الشامل مع Ocean Connecting",
       t1_desc: "تولي تصميم الهوية والمطبوعات الإشهارية (Brochures & Collateral)، مع قيادة الإنتاج المرئي من التصوير الميداني بالكاميرا إلى المونتاج الاحترافي وإدارة قنوات السوشيال ميديا.",
-      
-      t2_year: "2025 - 2027",
+
+      t2_year: "2025 - الآن",
       t2_title: "إعادة بناء الهوية والـ UI/UX مع SehaLink & Digital And Creativity",
       t2_desc: "قيادة الـ Rebranding الكامل للواجهات وتطبيقات الهاتف من الصفر، وتصميم الفيديوهات والموشن جرافيك الإعلاني، وإعداد عروض الـ Pitch Decks للشركاء والمستثمرين.",
-      
+
       t3_year: "2026",
-      t3_title: "إطلاق نموذج «ديزاينر بالنهار» (Designer Per Day)",
+      t3_title: "إطلاق نموذج «ديزاينر بالنهار»",
       t3_desc: "بناءً على دراسة متطلبات السوق والحاجة الميدانية لحلول إبداعية فورية بدون تعقيدات التوظيف، قررت إطلاق خدمة السبرينت اليومي الشامل لمواكبة الشركات والوكالات بفاتورة قانونية.",
 
-
-    
       values_heading: "مبادئ وقيم الخدمة ديالي :",
       v1_title: "السرعة فالتنفيذ واحترام المواعيد",
       v1_desc: "الـ Deadline كنز ما كنفرطش فيه. التسليم كيكون فالموعد المضبوط بلا أعذار ولا تعطال.",
@@ -1257,7 +1183,7 @@ portfolio_v2: {
       v2_desc: "كتستلم الملفات الأصلية كاملة بـ PSD, AI, Premiere, After Effects باش تبقى محتافظ بأصول مشروعك.",
       v3_title: "الشفافية والفوترة القانونية",
       v3_desc: "كنخدم بطرق رسمية وقانونية مع تسليم Devis مسبق وفاتورة رسمية (Facture) لضبط حسابات المحاسبة لشركتك.",
-      experience_badge: "🔒 التزام بالسرية التامة (NDA) والماركة البيضاء",
+      experience_badge: "🔒 التزام بالسرية التامة (NDA) والماركة البيضاء"
     },
 
     // Contact
@@ -1265,7 +1191,7 @@ portfolio_v2: {
       badge: "نهضرو فالمشروع ديالك",
       title: "تواصل معايا وحجز نهار العمل ديالك",
       subtitle: "عندك مشروع مستعجل، إطلاق منتوج، أو محتاج يد مساعدة فالوكالة؟ تواصل معايا مباشرة فواتساب أو عمر الاستمارة أسفله وغادي نجاوبك فالحين.",
-      
+
       info_heading: "معلومات الاتصال المباشرة",
       phone_label: "الهاتف وواتساب :",
       email_label: "البريد الإلكتروني :",
@@ -1279,7 +1205,7 @@ portfolio_v2: {
       form_name_placeholder: "مثال: كريم بنجلون / ستارت آب المغرب",
       form_email_placeholder: "karim@exemple.ma",
       form_phone_placeholder: "06 00 00 00 00",
-      form_message_placeholder: "شرح باختصار الاحتياجات الإبداعية والوقت اللي باغي تسالي فيه...", 
+      form_message_placeholder: "شرح باختصار الاحتياجات الإبداعية والوقت اللي باغي تسالي فيه...",
 
       payment_heading: "الفوترة والأداء القانوني فالمغرب :",
       payment_desc: "جميع الخدمات كيدوز عليها Devis رسمي مسبق، مع تسليم فاتورة تجارية قانونية (Facture) لضبط حسابات المحاسبة لشركتك. وسائل الأداء المعتمدة عبر التحويل البنكي الرسمي :",
@@ -1299,12 +1225,12 @@ portfolio_v2: {
       form_submit: "إرسال الرسالة وحجز الموعد"
     },
 
-    // FAQ Accordion (100% Translated in Moroccan Darija)
+    // FAQ Accordion
     faq: {
       heading: "الأسئلة الشائعة",
       title: "أسئلة كيتعاودو بزاف",
       q1: "كيفاش نقدر نحجز نهار الخدمة ديالي مع هشام ؟",
-      a1: "الطريقة ساهلة بزاف : صيفط ليا ميساج فواتساب فـ 0653342503 أو عمر الاستمارة فالموقع. كنهضرو ، كنحددو قائمة المهام اللي عندك، كنعطيك Devis رسمي فيه السعر والوقت، وكنبداو الخدمة.",
+      a1: "الطريقة ساهلة بزاف : صيفط ليا ميساج فواتساب فـ 06 53 34 25 03 أو عمر الاستمارة فالموقع. كنهضرو، كنحددو قائمة المهام اللي عندك، كنعطيك Devis رسمي فيه السعر والوقت، وكنبداو الخدمة.",
       q2: "واش كتسلم الملفات المفتوحة الأصلية (PSD, AI, Premiere) ؟",
       a2: "نعم 100%. جميع الملفات الأصلية المفتوحة بالطبقات ديالها كتسلم ليك كاملة فآخر نهار الخدمة. كتكون نتا هو المالك الوحيد والشرعي لجميع التصاميم والفيديوهات.",
       q3: "واش كتعطي Facture رسمية معترف بيها قانونياً فالمغرب للمحاسبة ؟",
@@ -1313,7 +1239,7 @@ portfolio_v2: {
       a4: "كنستخدمو أقوى أدوات الذكاء الاصطناعي (AI) لتوليد مشاهد واقعية، أصوات احترافية، وعناصر بصرية جذابة، ومن بعد كنديرو المونتاج، تصحيح الألوان (Color Grading) وهندسة الصوت بأحدث برامج المونتاج بحال Premiere Pro و DaVinci Resolve باش تخرج النتيجة سينمائية."
     },
 
-    // Legal & Footer (100% Translated in Moroccan Darija)
+    // Legal & Footer
     legal: {
       privacy_badge: "مطابقة لقوانين CNDP المغربية",
       privacy_title: "سياسة الخصوصية وحماية المعطيات الشخصية",
@@ -1323,122 +1249,68 @@ portfolio_v2: {
 
       terms_badge: "الإطار القانوني والتعاقدي",
       terms_title: "شروط الاستخدام والخدمة القانونية",
-      terms_p1: "هاد الشروط كتنظم جميع الخدمات الإبداعية اللي كيقدمها هشام الدغمومي بنظام خدمة « ديزاينر بالنهار » (Designer Per Day).",
+      terms_p1: "هاد الشروط كتنظم جميع الخدمات الإبداعية اللي كيقدمها هشام الدغمومي بنظام خدمة « ديزاينر بالنهار ».",
       terms_p2: "1. الـ Devis والحجز : كل نهار عمل كيبدا بعد الاتفاق على لائحة المهام وقبول الـ Devis الرسمي المحدد للسعر والوقت.",
       terms_p3: "2. الملكية الفكرية : بمجرد أداء الفاتورة، كيولي العميل هو المالك الحصري 100% لجميع الحقوق والملفات المفتوحة المسلمة.",
       terms_p4: "3. الفوترة والأداء : الأداء كيتم بتحويل بنكي رسمي (CIH Bank / Attijariwafa bank) مع تسليم فاتورة تجارية قانونية قابلة للخصم المحاسباتي.",
 
       back_home: "← الرجوع للصفحة الرئيسية",
-      footer_rights: "جميع الحقوق محفوظة. Devis و Facture قانونية فالمغرب."
+      footer_rights: "© 2026 هشام الدغمومي. جميع الحقوق محفوظة. Devis و Facture قانونية فالمغرب."
     },
 
-
-        tarifs: {
-
+    tarifs: {
       page_badge: "الخدمات والتعاون • Hicham Edd",
-
       page_title: "اختر صيغة التعاون المناسبة لفريقك",
-
       page_subtitle: "صيغتان واضحتان ومرنتان للعمل معاً — تنقّل بين السبرينت والساعات أو الباقات المتكاملة أدناه.",
-
       tab1: "خدمات الساعات والسبرينت",
-
       tab2: "الباقات والمرافقة الشهرية",
-
       o1_tag: "الخيار 01 • تنفيذ عند الطلب",
-
       o1_title: "الدعم بالساعة وأيام السبرينت المخصصة",
-
       o1_desc: "ادفع فقط مقابل وقت التصميم المركّز — مثالي للتحديثات المستمرة، تنويعات الإعلانات، الإطلاقات المستعجلة، أو إنجاز المهام الإبداعية المتراكمة.",
-
       o1_btn: "اطلب عرض سعر للساعات ←",
-
       o1_c1_title: "⏱️ الدعم بالساعة عند الطلب",
-
       o1_c1_badge: "ساعات مرنة",
-
       custom_quote: "عرض سعر مخصص",
-
       per_hour: "/ ساعة",
-
       o1_c1_desc: "مثالي للمشاريع المتطورة، تنويعات الإعلانات السريعة، تحسين عروض التقديم (Pitch Decks)، والصيانة البصرية المستمرة مع تقارير وقت شفافة وتخفيضات عند تجاوز 25 ساعة في الشهر.",
-
       o1_c2_title: "⚡ سبرينت يوم عمل مخصص",
-
       o1_c2_badge: "6.5 ساعات صافية",
-
       per_sprint_day: "/ يوم سبرينت",
-
       o1_c2_desc: "تركيز كامل 100% على علامتك التجارية طوال يوم إنتاج كامل — مثالي لإطلاق بنرات الحملات، الكاروسيل، أو واجهات المستخدم خلال 24 ساعة.",
-
       o1_g1_t: "⚡ مرونة بدون التزام طويل",
-
       o1_g1_d: "زِد أو قلّص الساعات وأيام السبرينت حسب وتيرة مشروعك في أي وقت.",
-
       o1_g2_t: "📁 ملكية كاملة لملفات المصدر",
-
       o1_g2_d: "استلم ملفات الويب والطباعة بالإضافة إلى ملفات المصدر المرتبة (PSD, AI, Figma).",
-
       o1_g3_t: "🔒 فاتورة رسمية واتفاقية سرية NDA",
-
       o1_g3_d: "دفع آمن مع عرض سعر (Devis) وفاتورة قانونية رسمية واتفاقية سرية كاملة.",
-
       o2_tag: "الخيار 02 • باقات مهيكلة",
-
       o2_title: "الباقات الإبداعية والمرافقة الشهرية",
-
       o2_desc: "باقات متكاملة مصممة لإطلاق المنتجات، إدارة محتوى السوشيال ميديا الشهري، ودعم الوكالات بنظام White-Label.",
-
       o2_btn: "اطلب عرض سعر للباقة ←",
-
       o2_p1_t: "🚀 باقة إطلاق المشاريع",
-
-      o2_p1_b: "سبرينت يومين",
-
+      o2_p1_b: "سبرينت يومين • عرض ثمن (Devis)",
       o2_p1_d: "هوية بصرية جاهزة للإطلاق، نظام خطوط، مجموعة بنرات إعلانية، وموكاب ثلاثي الأبعاد واقعي للمنتجات أو التغليف خلال 48 ساعة.",
-
       o2_p2_t: "📱 باقة محتوى 30 يوم",
-
-      o2_p2_b: "+15 تصميم",
-
+      o2_p2_b: "+15 تصميم • عرض ثمن (Devis)",
       o2_p2_d: "شهر كامل من منشورات السوشيال ميديا المتناسقة (1080×1350)، الكاروسيلات التعليمية، والتصاميم الترويجية الجاهزة للنشر.",
-
       o2_p3_t: "🔄 المرافقة الإبداعية الشهرية",
-
-      o2_p3_b: "أولوية مستمرة",
-
+      o2_p3_b: "أولوية مستمرة • عرض ثمن (Devis)",
       o2_p3_d: "احجز أيام إنتاج مخصصة كل شهر (2، 4، أو 8 أيام) لتصميم الهوية، العروض التقديمية، وأصول الحملات مع متابعة أسبوعية.",
-
       o2_p4_t: "🏢 دعم الوكالات (White-Label)",
-
-      o2_p4_b: "سرية تامة NDA",
-
+      o2_p4_b: "سرية تامة NDA • عرض ثمن (Devis)",
       o2_p4_d: "سند إضافي موثوق لوكالات التسويق عند ضغط المشاريع — التزام صارم بدليل الهوية للعميل وتسليم ملفات المصدر الأصلية مرتبة.",
-
       o2_proc_title: "كيفاش كنتفقو ونبداو؟",
-
       o2_s1_k: "01 • الاستكشاف",
-
       o2_s1_t: "تحديد نطاق العمل",
-
       o2_s1_d: "محادثة سريعة عبر واتساب أو الإيميل للاتفاق على المخرجات، الأهداف، والجدول الزمني.",
-
       o2_s2_k: "02 • المقترح",
-
       o2_s2_t: "عرض سعر مخصص",
-
       o2_s2_d: "توصّل بعرض مكتوب وواضح يحدد المخرجات بدقة والميزانية ومراحل التسليم.",
-
       o2_s3_k: "03 • التسليم",
-
       o2_s3_t: "الإنتاج والتسليم النهائي",
-
       o2_s3_d: "معاينات مباشرة، تعديلات سريعة، وتسليم نهائي للنسخ الجاهزة وملفات المصدر والفاتورة.",
-
       cta_heading: "جاهز نبداو الخدمة؟ تواصل معايا مباشرة على واتساب",
-
       cta_wa_btn: "تواصل عبر الواتساب الآن"
-
     },
 
     case_dc: {
@@ -1455,17 +1327,21 @@ portfolio_v2: {
       kpi3_val: "Social Media & Ads",
       kpi4_label: "المستوى",
       kpi4_val: "شركات عالمية ومحلية",
+      stat1_label: "علامات",
+      stat2_label: "تصميم",
+      stat3_label: "ومواكبة مستمرة",
       showcase_eyebrow: "اختر العميل لمعاينة التصاميم",
       showcase_title: "عينة من البوستات المنجزة لكل شركة (6 صور لكل عميل)",
       showcase_desc: "اضغط على اسم أي شركة أو علامة تجارية باش تتبدل الصور الـ 6 مباشرة على الشاشة.",
       posts_count_badge: "6 تصاميم مختارة",
-      cta_badge: "شراكة مع الوكالات والشركات (White-Label / Per Day)",
+      cta_badge: "شراكة مع الوكالات والشركات (White-Label / بالنهار)",
       cta_title: "عندك وكالة تواصل أو شركة وباغي ديزاينر كيخدم على معايير الوكالات الكبرى؟",
       cta_desc: "تواصل معايا مباشرة على واتساب للعمل بنظام الأيام المركزة أو الباقات الشهرية مع Devis و Facture قانونية.",
-      cta_whatsapp: "تواصل معايا فـ WhatsApp 📲",
+      cta_whatsapp: "تواصل فواتساب • 06 53 34 25 03",
       cta_back: "الرجوع إلى البورتفوليو"
-    },  
-case_nihao: {
+    },
+
+    case_nihao: {
       back_btn: "→ الرجوع إلى البورتفوليو",
       badge: "دراسة حالة • الباك الشهري والسوشيال ميديا — Nihao Services",
       hero_eyebrow: "التعليم الدولي واستقطاب الطلبة للدراسة في الصين",
@@ -1524,12 +1400,12 @@ case_nihao: {
       cta_title: "بغيتي تغذي حملاتك الإعلانية كل شهر مع شريك إبداعي كيسلّم فأقل من 24 ساعة؟",
       cta_desc: "خلي ليا التوجيه الفني ديال صفحاتك بنظام الباك الشهري المستمر: صيفط ليا المحتوى مع كل مستجد وخد تصاميم واجدة تجيب المبيعات والتسجيلات.",
       cta_box: '<strong class="text-brand-gold">اطلب عرض سعر مخصص (Devis):</strong> تحليل سريع لصفحتك الحالية ومقترح باك شهري مناسب لحجم عملك خلال 24 ساعة.',
-      cta_whatsapp: "تواصل معايا مباشرة فـ WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "تواصل فواتساب • 06 53 34 25 03",
       cta_quote: "اطلب عرض سعر مخصص",
       cta_back: "الرجوع إلى البورتفوليو"
     },
 
-case_rentech_posts: {
+    case_rentech_posts: {
       back_btn: "→ الرجوع إلى البورتفوليو",
       badge: "دراسة حالة • حملة سوشيال ميديا SaaS B2B — Rentech",
       hero_eyebrow: "SaaS السيارات بالمغرب • برنامج تدبير أسطول الوكالات",
@@ -1583,12 +1459,12 @@ case_rentech_posts: {
       cta_title: "كتطلق حملة B2B أو SaaS وباغي تصاميم موجهة للتحويل والمبيعات؟",
       cta_desc: "خلّينا نحولو مزايا منتجك لحجج بصرية مقنعة، بنموذج أولي كيتعتمد بسرعة وتسليم جماعي جاهز للنشر.",
       cta_box: '<strong class="text-brand-gold">اطلب عرض سعر مخصص (Devis):</strong> تأطير سريع لحملتك ومقترح إبداعي خلال 24 ساعة.',
-      cta_whatsapp: "تواصل معايا مباشرة فـ WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "تواصل فواتساب • 06 53 34 25 03",
       cta_video: "شاهد دراسة حالة فيديو Rentech ←",
       cta_back: "الرجوع إلى البورتفوليو"
     },
 
-case_sehalink_design: {
+    case_sehalink_design: {
       back_btn: "→ الرجوع إلى البورتفوليو",
       badge: "دراسة حالة • التوجيه الفني والسوشيال ميديا — SehaLink",
       hero_eyebrow: "ستارتاب الصحة الرقمية بالمغرب • شراكة إبداعية مستمرة",
@@ -1645,14 +1521,14 @@ case_sehalink_design: {
       cta_title: "كتطلق أو كتطور ستارتاب وباغي ديزاينر مخصص يواكبك فـ جميع التصاميم؟",
       cta_desc: "سوشيال ميديا، عروض تقديمية للمستثمرين، مونتاج فيديو أو هوية بصرية: خلّينا نبنيو مواكبة مستمرة ترفع مصداقية مشروعك.",
       cta_box: '<strong class="text-brand-gold">اطلب عرض سعر مخصص (Devis):</strong> تواصل سريع على أهدافك ومقترح مواكبة إبداعية خلال 24 ساعة.',
-      cta_whatsapp: "تواصل معايا مباشرة فـ WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "تواصل فواتساب • 06 53 34 25 03",
       cta_uiux: "شاهد دراسة حالة UI/UX SehaLink ←",
       cta_back: "الرجوع إلى البورتفوليو"
     },
-    
-case_sehalink_uiux: {
+
+    case_sehalink_uiux: {
       back_btn: "← رجوع للبورتفوليو",
-      badge: "دراسة حالة 01 • UI/UX ويب وموبايل — SehaLink",
+      badge: "دراسة حالة 02 • UI/UX ويب وموبايل — SehaLink",
       hero_eyebrow: "منصة HealthTech مغربية — خدامة أونلاين (2026)",
       hero_title: '<span class="text-brand-gold">SehaLink</span> — هندسة UI/UX كاملة للموقع والتطبيق الطبي',
       hero_desc: 'تصميم شامل لتجربة المريض والطبيب (<strong class="text-white">Web + App Mobile</strong>) لمنصة <strong class="text-brand-gold">SehaLink</strong> : من الاستشارة الطبية بالفيديو حتى لتسيير الملفات الطبية والفواتير — اليوم المنصة رسمياً أونلاين.',
@@ -1716,14 +1592,14 @@ case_sehalink_uiux: {
       cta_title: "كتطور منصة SaaS أو تطبيق موبايل وباغي UI/UX كيقنع وكيبيع ؟",
       cta_desc: "زور SehaLink أونلاين أو تواصل معايا مباشرة نهضرو على المشروع ديالك ونبنيو واجهات واضحة، احترافية وجاهزة للبرمجة.",
       cta_box: '<strong class="text-brand-gold">طلب عرض ثمن مخصص :</strong> تدقيق سريع لمسار المستخدمين واقتراح هيكلة UI/UX فأقل من 24 ساعة.',
-      cta_whatsapp: "تواصل مباشرة فواتساب (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "تواصل فواتساب • 06 53 34 25 03",
       cta_visit: "<span>زيارة SehaLink</span><span>↗</span>",
       cta_back: "رجوع للبورتفوليو"
     },
 
     case_rentech_video: {
       back_btn: "→ الرجوع إلى البورتفوليو",
-      badge: "دراسة حالة 03 • مشروع Rentech",
+      badge: "دراسة حالة فيديو • مشروع Rentech",
       hero_title: 'كواليس إنتاج الفيديو الإعلاني لـ <span class="text-brand-gold">Rentech</span>',
       hero_subtitle: "رحلة صناعة فيديو إعلاني متكامل لبرنامج تدبير وكالات كراء السيارات بالمغرب: من كتابة السكريبت وتوليد الصوت والمشاهد بالذكاء الاصطناعي، إلى المونتاج وتصحيح الألوان والتصدير النهائي.",
       video_tag: "النتيجة النهائية • 1080×1350",
@@ -1770,11 +1646,11 @@ case_sehalink_uiux: {
       cta_badge: "خدمة إنتاج الفيديو الإعلاني",
       cta_title: "باغي فيديو إعلاني احترافي بحال هذا لمشروعك؟",
       cta_desc: "تواصل معايا مباشرة على واتساب باش نخدمو على السكريبت، توليد المشاهد، والمونتاج الكامل لإعلانك مع Devis و Facture قانونية.",
-      cta_whatsapp: "طلب فيديو إعلاني فـ WhatsApp 📲",
+      cta_whatsapp: "طلب فيديو فواتساب • 06 53 34 25 03",
       cta_back: "الرجوع إلى البورتفوليو"
     },
 
-portfolio_v2: {
+    portfolio_v2: {
       eyebrow: "البورتفوليو ودراسات الحالة",
       title: "الأعمال ودراسات الحالة",
       subtitle: "اكتشف من جهة معرض الأعمال المتنوعة مع الوكالات، ومن جهة أخرى دراسات الحالة المفصلة فـ UI/UX، التجارة الإلكترونية والسوشيال ميديا.",
@@ -1783,7 +1659,7 @@ portfolio_v2: {
       sec1_eyebrow: "القسم 01 • البورتفوليو (Portfolio)",
       sec1_title: "معرض الأعمال والتعاون مع الوكالات",
       sec1_desc: "إنتاج بصري احترافي بنظام White-Label واشتراكات شهرية لصالح علامات عالمية وشركات مغربية رائدة.",
-      dc_badge: "وكالة • 7+ علامات",
+      dc_badge: "وكالة • 9 علامات",
       dc_stats: "100+ تصميم • 6 قطاعات",
       dc_eyebrow: "تجربة وكالة (الدار البيضاء) • White-Label & Retainer",
       dc_title: "Digital & Creativity — معرض الأعمال المتعدد",
@@ -1793,7 +1669,7 @@ portfolio_v2: {
       sec2_title: "التحديات التجارية، قرارات التصميم والنتائج",
       sec2_desc: "تحليل مفصّل لكل مشروع : مشاكل العميل، هندسة UX/CRO، المحاور الإبداعية والمخرجات النهائية.",
       dupuis_badge: "دراسة حالة 01 • E-Commerce & CRO",
-      dupuis_eyebrow: "هندسة متجر إلكتروني فاخر (سويسرا / أوروبا)",
+      dupuis_eyebrow: "هندسة متجر إلكتروني فاخر (كندا / كيبيك)",
       dupuis_title: "DUPUIS — إعادة تصميم UI/UX ورفع التحويل",
       dupuis_meta: "UI/UX Design • بيسي وموبايل • صفحات المنتوجات والأداء",
       dupuis_desc: "إعادة تصميم شاملة لمسار الشراء والتوجيه الفني للمتجر باش نرفعو الثقة ومعدل التحويل لمنتوجات فاخرة.",
@@ -1809,7 +1685,7 @@ portfolio_v2: {
       seha_des_desc: "مواكبة مستمرة للستارتاب : كاروسيلات طبية تعليمية، حملات بناء الثقة وهوية بصرية موحّدة للسوشيال ميديا.",
       nihao_badge: "دراسة حالة 04 • باقة شهرية",
       nihao_eyebrow: "حملة سوشيال ميديا — الدراسة فالصين",
-      nihao_title: "مركز Nihao — Nihao Brand",
+      nihao_title: "مركز Nihao — Nihao Services",
       nihao_meta: "التعليم • 12 بوست • التسليم فأقل من 24 ساعة",
       nihao_desc: "5 محاور بصرية لإقناع الطلبة والآباء : المنح الدراسية، سمعة الجامعات الصينية والمواكبة الكاملة.",
       rentech_posts_badge: "دراسة حالة 05 • سبرينت يومين",
@@ -1821,24 +1697,10 @@ portfolio_v2: {
       cta_badge: "متاح هاد الأسبوع • عرض ثمن وفاتورة قانونية فالمغرب",
       cta_title: "عندك مشروع UI/UX، متجر إلكتروني أو حملة سوشيال ميديا باغي تطلقها دغيا ؟",
       cta_desc: "تواصل معايا فواتساب نحدّدو الأهداف ديالك ونبدأو بسبرينت مخصص ولا مواكبة شهرية.",
-      cta_whatsapp: "تواصل فواتساب (+212 6 53 34 25 03) 📲",
-      cta_services: "شوف الخدمات والأسعار →"
+      cta_whatsapp: "تواصل فواتساب • 06 53 34 25 03",
+      cta_services: "شوف الخدمات والحلول ←"
     },
-    
-    case_dc: {
-      back_btn: "→ الرجوع إلى البورتفوليو",
-      agency_badge: "بورتفوليو الوكالة • Digital & Creativity (الدار البيضاء)",
-      hero_title: 'تعاون مع وكالة — <span class="text-brand-gold">Digital & Creativity</span>',
-      hero_desc: "إنتاج إبداعي مستمر (منشورات سوشيال ميديا، كاروسيل وفيديوهات) لصالح العلامات التجارية ديال الوكالة.",
-      stat1_label: "علامات",
-      stat2_label: "تصميم",
-      stat3_label: "ومواكبة مستمرة",
-      cta_badge: "شراكة مع الوكالات والعلامات الكبرى",
-      cta_title: "كتقلب على شريك إبداعي يخدم معاك بمستوى يليق بالعلامات ديالك؟",
-      cta_desc: "تواصل معايا باش نناقشو احتياجاتك فـ التوجيه الفني، حملات السوشيال ميديا أو العمل بنظام White-Label على المقاس.",
-      cta_whatsapp: "طلب عرض ثمن على WhatsApp 📲",
-      cta_back: "الرجوع إلى البورتفوليو"
-    },
+
     case_dupuis: {
       back_btn: "→ الرجوع إلى البورتفوليو",
       badge: "دراسة حالة • UI/UX واستراتيجية التحويل CRO — DUPUIS (كندا)",
@@ -1904,14 +1766,12 @@ portfolio_v2: {
       cta_title: "كتطوّر علامة تجارية فاخرة أو كتجهّز لإعادة تصميم متجرك لرفع المبيعات؟",
       cta_desc: "خلّينا نصممو واجهة ترفع قيمة علامتك التجارية، تطمئن عملاءك من الثانية الأولى، وتزيد متوسط قيمة السلة بشكل مستدام.",
       cta_box: '<strong class="text-brand-gold">اطلب عرض سعر مخصص (Devis):</strong> تدقيق سريع لمسار المنتوج ومقترح هندسة UI/UX خلال 24 ساعة.',
-      cta_whatsapp: "تواصل معايا مباشرة فـ WhatsApp (+212 6 53 34 25 03) 📲",
+      cta_whatsapp: "تواصل فواتساب • 06 53 34 25 03",
       cta_quote: "اطلب عرض سعر مخصص",
       cta_back: "الرجوع إلى البورتفوليو"
-    },
-
+    }
   }
 };
-
 if (typeof window !== 'undefined') {
   window.translations = translations;
 }
